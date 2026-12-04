@@ -39,11 +39,15 @@ const plans = {
     <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text>`),
 };
 
-export function plan(id, { titre = '', classe = '', effet = '' } = {}) {
+/* Chaque dessin est centré dans le même cadre (même échelle pour les trois studios). */
+const CENTRE = { loma135: '13 4', loma58: '48 52', 'studio-photo': '-6 26' };
+const ECHELLE = brut('<g class="plan-echelle"><path d="M25 314 H125 M25 309 V319 M75 311 V317 M125 309 V319"/><text x="75" y="333" text-anchor="middle">5 m</text></g>');
+
+export function plan(id, { titre = '', classe = '', effet = '', echelle = false } = {}) {
   const dessin = plans[id];
   if (!dessin) return '';
   T = 'data-trait pathLength="1"' + (effet ? ` data-effet="${effet}"` : '');
-  const svg = html`<svg class="plan ${classe}" viewBox="0 -4 250 304" role="img" aria-label="${titre}">${dessin()}</svg>`;
+  const svg = html`<svg class="plan ${classe}" viewBox="0 -4 250 342" role="img" aria-label="${titre}"><g transform="translate(${brut(CENTRE[id] || '0 0')})">${dessin()}</g>${echelle ? ECHELLE : ''}</svg>`;
   T = 'data-trait pathLength="1"';
   return svg;
 }

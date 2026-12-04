@@ -1,13 +1,17 @@
 {
- "id": "20261204-131921-complet",
- "date": "2026-12-04T13:40:50.688Z",
- "niveau": "complet",
- "pages": "toutes",
- "etapes": "toutes",
- "version": "1",
+ "id": "20261204-144031-standard-cible-partiel",
+ "date": "2026-12-04T14:42:34.912Z",
+ "niveau": "standard",
+ "pages": "/,/studios",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 26,
- "nonLances": 1,
+ "aRegarder": 10,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

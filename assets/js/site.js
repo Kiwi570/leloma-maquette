@@ -1,6 +1,6 @@
 /* Effets propres au LOMA (direction « La régie »). Chaque effet propre porte data-effet="nom-du-plan".
    Le socle gère l'ouverture, le voile en iris, l'en-tête, les boucles, les mesures et la bibliothèque d'effets. */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -140,8 +140,9 @@ function piste() {
     tete.style.setProperty('--x', `${c.offsetLeft + c.offsetWidth / 2}px`);
   }));
   if (!gsap || !ST()) return;
+  const tel = window.matchMedia('(max-width: 760px)').matches;
   ST().create({
-    trigger: '.productions', start: 'top 70%', end: 'bottom 70%', scrub: 0.3,
+    trigger: '.productions', start: tel ? 'top 35%' : 'top 70%', end: tel ? 'bottom bottom' : 'bottom 70%', scrub: 0.3,
     onUpdate: (self) => {
       const x = self.progress * p.clientWidth;
       tete.style.setProperty('--x', `${x}px`);
@@ -229,6 +230,9 @@ function pellicule() {
   gsap.fromTo(p, { x: 0 }, { x: () => -Math.max(0, p.scrollWidth - window.innerWidth + 32), ease: 'none', scrollTrigger: { trigger: p.parentElement, start: 'top bottom', end: 'bottom top', scrub: 0.5, invalidateOnRefresh: true } });
 }
 
+/* Comparatif des studios : les barres de surface se remplissent à la même échelle. */
+function surfaces() { io($$('[data-effet="surfaces"]'), (el) => el.classList.add('mesuree')); }
+
 /* Kit d'éclairage : les projecteurs s'allument un par un. */
 function projecteurs() {
   io($$('[data-effet="projecteurs"]'), (ul) => $$('li', ul).forEach((li, i) => setTimeout(() => li.classList.add('allumee'), 120 * i)), { threshold: 0.25 });
@@ -287,8 +291,8 @@ function incrustation() {
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0b1030'); g.addColorStop(1, '#2a1846');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     for (let i = 0; i < 160; i++) { const x = (i * 97.13) % W, y = (i * 57.71) % (H * 0.8), s = (i % 5) / 3 + 0.4; ctx.fillStyle = `rgba(255,255,255,${0.35 + (i % 4) / 6})`; ctx.fillRect(x, y, s, s); }
-    ctx.fillStyle = '#efe9da'; ctx.beginPath(); ctx.arc(W * 0.72, H * 0.2, Math.min(W, H) * 0.1, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = 'rgba(180,170,150,.5)'; [[0.69, 0.18, 0.018], [0.75, 0.23, 0.012], [0.71, 0.25, 0.01]].forEach(([x, y, rr]) => { ctx.beginPath(); ctx.arc(W * x, H * y, Math.min(W, H) * rr * 2, 0, Math.PI * 2); ctx.fill(); });
+    ctx.fillStyle = '#efe9da'; ctx.beginPath(); ctx.arc(W * 0.5, H * 0.3, Math.min(W, H) * 0.12, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = 'rgba(180,170,150,.5)'; [[0.47, 0.28, 0.02], [0.53, 0.33, 0.014], [0.5, 0.25, 0.011]].forEach(([x, y, rr]) => { ctx.beginPath(); ctx.arc(W * x, H * y, Math.min(W, H) * rr * 2, 0, Math.PI * 2); ctx.fill(); });
     const decor = ctx.getImageData(0, 0, W, H), p = photo.data, d = decor.data;
     for (let i = 0; i < p.length; i += 4) {
       const R = p[i], G = p[i + 1], B = p[i + 2], ex = G - Math.max(R, B);
@@ -303,7 +307,7 @@ function incrustation() {
   if (!gsap || !ST()) { cv.style.opacity = 1; return; }
   gsap.fromTo(cv, { opacity: 1, clipPath: 'inset(0% 100% 0% 0%)' }, {
     opacity: 1, clipPath: 'inset(0% 0% 0% 0%)', ease: 'none',
-    scrollTrigger: { trigger: fig, start: 'top 70%', end: 'bottom 45%', scrub: 0.5, onUpdate: (s) => fig.style.setProperty('--apres', s.progress > 0.5 ? 1 : 0) },
+    scrollTrigger: { trigger: fig, start: 'top 75%', end: 'center 50%', scrub: 0.5, onUpdate: (s) => fig.style.setProperty('--apres', s.progress > 0.5 ? 1 : 0) },
   });
 }
 
@@ -356,7 +360,7 @@ demarrer({
     onAir();
     prompteur();
     clap();
-    plansCotes(); pellicule(); projecteurs(); chaises(); roles(); badge(); frise(); mire(); incrustation(); etapes();
+    plansCotes(); surfaces(); pellicule(); projecteurs(); chaises(); roles(); badge(); frise(); mire(); incrustation(); etapes();
   },
   /* Intro : décompte d'antenne 3, 2, 1, puis le point rouge du logo glisse jusqu'au voyant REC de la page
      et le panneau s'ouvre depuis lui (versObjet, fin à 2,3 s). */

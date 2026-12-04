@@ -1,5 +1,30 @@
 {
-  "siteActuel": "www.leloma.fr",
-  "pagesTypes": ["/", "/studios", "/espaces-de-travail", "/education-a-l-image", "/contact"],
-  "effets": ["regie", "levier", "time-code", "conducteur", "levier-tarifs", "piste-montage", "on-air", "prompteur", "clap", "pellicule", "projecteurs", "chaises", "incrustation", "frise-ecrans", "roles", "badge", "mire"]
+ "siteActuel": "www.leloma.fr",
+ "pagesTypes": [
+  "/",
+  "/studios",
+  "/espaces-de-travail",
+  "/education-a-l-image",
+  "/contact"
+ ],
+ "effets": [
+  "regie",
+  "levier",
+  "time-code",
+  "conducteur",
+  "levier-tarifs",
+  "piste-montage",
+  "on-air",
+  "prompteur",
+  "clap",
+  "pellicule",
+  "projecteurs",
+  "chaises",
+  "incrustation",
+  "frise-ecrans",
+  "roles",
+  "badge",
+  "mire",
+  "surfaces"
+ ]
 }

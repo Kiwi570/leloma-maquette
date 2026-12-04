@@ -4,6 +4,14 @@ import { html } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'espaces-de-travail', fichier: 'espaces-de-travail', imagePartage: 'coworking-salon-1168.webp' };
 
+/* 30 chaises autour d'une grande table : 12 de chaque côté, 3 à chaque bout (positions en % du plan). */
+const chaises = [
+  ...Array.from({ length: 12 }, (_, i) => [17 + i * 6, 14, 0]),
+  ...Array.from({ length: 3 }, (_, i) => [92, 33 + i * 17, 90]),
+  ...Array.from({ length: 12 }, (_, i) => [83 - i * 6, 86, 180]),
+  ...Array.from({ length: 3 }, (_, i) => [8, 67 - i * 17, 270]),
+];
+
 export default (c) => {
   const o = c.donnees.offre;
   return html`
@@ -60,8 +68,9 @@ export default (c) => {
     <div>
       <h2 id="salle-titre" data-anime="lignes">${c.t('espaces.salle.titre')}</h2>
       <p>${c.t('espaces.salle.texte')}</p>
-      <div class="chaises" data-effet="chaises" role="img" aria-label="${c.s('espaces.salle.places')}">
-        ${Array.from({ length: 30 }, (_, i) => html`<span style="--i:${i}"></span>`)}
+      <div class="salle-plan" data-effet="chaises" role="img" aria-label="${c.s('espaces.salle.table')}">
+        <span class="salle-table"></span>
+        ${chaises.map(([x, y, r], i) => html`<span class="chaise" style="--x:${x}%;--y:${y}%;--r:${r}deg;--i:${i}"></span>`)}
       </div>
       <p class="chaises-legende">${c.t('espaces.salle.places')}</p>
     </div>
@@ -90,7 +99,10 @@ export default (c) => {
       <h2 id="fin-espaces" data-anime="lignes">${c.t('espaces.fin.titre')}</h2>
       <p>${c.t('espaces.fin.texte')}</p>
     </div>
-    <p class="bande-fin-actions">${c.lien('contact', { ancre: 'devis', classe: 'bouton', texte: c.t('espaces.fin.action') })}<a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    <div class="bande-fin-actions">
+      <p class="bande-fin-choix"><span>${c.t('espaces.fin.choix')}</span>${c.lien('contact', { ancre: 'devis', params: 'projet=coworking', classe: 'puce-lien', texte: c.t('accueil.espaces.coworking') })}${c.lien('contact', { ancre: 'devis', params: 'projet=bureau', classe: 'puce-lien', texte: c.t('accueil.espaces.bureaux') })}${c.lien('contact', { ancre: 'devis', params: 'projet=salle', classe: 'puce-lien', texte: c.t('accueil.espaces.salle') })}</p>
+      <p>${c.lien('contact', { ancre: 'devis', classe: 'bouton', texte: c.t('espaces.fin.action') })} <a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    </div>
   </div>
 </section>`;
 };

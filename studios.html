@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/league-spartan-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16161D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -121,7 +121,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <span class="calque-scan" data-effet="table-tracante" aria-hidden="true"></span>
     <div class="calque-plans">
       <a class="calque-plan" href="#loma135" data-sans-transition>
-        <svg class="plan calque-svg" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA135">
+        <svg class="plan calque-svg" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA135"><g transform="translate(13 4)">
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H200 V294 H150"/>
     <path data-trait pathLength="1" class="plan-mur" d="M140 294 H10 V266"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 252 V10"/>
@@ -135,32 +135,69 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-legende" x="105" y="58" text-anchor="middle">Plateau 110 m²</text>
     <text class="plan-legende" x="105" y="74" text-anchor="middle">Hauteur 5 m</text>
     <text class="plan-petit" x="108" y="232" text-anchor="middle">Grid 9 × 6 m</text>
-    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></svg>
+    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></g><g class="plan-echelle"><path d="M25 314 H125 M25 309 V319 M75 311 V317 M125 309 V319"/><text x="75" y="333" text-anchor="middle">5 m</text></g></svg>
         <span class="calque-nom">LOMA135</span>
       </a><a class="calque-plan" href="#loma58" data-sans-transition>
-        <svg class="plan calque-svg" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA58">
+        <svg class="plan calque-svg" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA58"><g transform="translate(48 52)">
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H130 V204 H112"/>
     <path data-trait pathLength="1" class="plan-mur" d="M100 204 H10 V180"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 166 V10"/>
     <text class="plan-cote" x="70" y="6" text-anchor="middle">6 m</text>
     <text class="plan-cote" x="138" y="107" transform="rotate(90 138 107)" text-anchor="middle">9,7 m</text>
     <text class="plan-legende" x="70" y="100" text-anchor="middle">58 m²</text>
-    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></svg>
+    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></g></svg>
         <span class="calque-nom">LOMA58</span>
       </a><a class="calque-plan" href="#studio-photo" data-sans-transition>
-        <svg class="plan calque-svg" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : Studio photo">
+        <svg class="plan calque-svg" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : Studio photo"><g transform="translate(-6 26)">
     <path data-trait pathLength="1" class="plan-mur" d="M20 140 H200"/>
     <path data-trait pathLength="1" class="plan-vert-clair" d="M150 140 H70 Q40 140 40 110 V84"/>
     <path data-trait pathLength="1" class="plan-mur" d="M30 140 V84"/>
     <path data-trait pathLength="1" class="plan-fin" d="M210 140 V84"/>
     <text class="plan-cote" x="216" y="116" text-anchor="start">2,8 m</text>
     <text class="plan-legende" x="110" y="162" text-anchor="middle">Coupe du cyclo</text>
-    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></svg>
+    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></g></svg>
         <span class="calque-nom">Studio photo</span>
       </a>
     </div>
     <figcaption class="calque-legende masque-ecran-bas">Les trois plans à la même échelle. Plans d&#39;après les fiches techniques du LOMA. Le studio photo n&#39;a pas de plan au sol publié.</figcaption>
   </figure>
+</section>
+<section class="comparatif clair" id="comparer" aria-labelledby="comparer-titre">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 id="comparer-titre" data-anime="lignes">Les trois studios en un coup d&#39;œil</h2>
+      <p>Tarifs professionnels hors taxes, studio nu. Loge, cuisine, sanitaires et accès camion compris partout.</p>
+    </div>
+    <table class="comparatif-table" data-effet="surfaces">
+      <caption class="visuellement-cache">Comparatif des trois studios du LOMA</caption>
+      <thead><tr><th scope="col">Studio</th><th scope="col">Taille</th><th scope="col">Hauteur</th><th scope="col">En semaine</th><th scope="col">Le week-end</th><th scope="col">Kit d&#39;éclairage</th><th scope="col"><span class="visuellement-cache">Devis</span></th></tr></thead>
+      <tbody><tr>
+        <th scope="row"><a href="#loma135" data-sans-transition>LOMA135</a><span>Le grand plateau</span></th>
+        <td data-l="Taille"><strong>135 m²</strong><span>dont 110 m² de plateau</span><span class="surface" aria-hidden="true"><span style="--v:1"></span></span></td>
+        <td data-l="Hauteur"><strong>5 m</strong></td>
+        <td data-l="En semaine" data-prix><strong>850 € HT</strong><span>la journée</span></td>
+        <td data-l="Le week-end" data-prix><strong>980 € HT</strong><span>la journée</span></td>
+        <td data-l="Kit d&#39;éclairage" data-prix><strong>290 € HT</strong><span>par jour</span></td>
+        <td><a href="/contact?projet=loma135#devis" class="bouton bouton--petit" data-libelle="Contact" aria-label="Demander un devis pour le LOMA135">Devis</a></td>
+      </tr><tr>
+        <th scope="row"><a href="#loma58" data-sans-transition>LOMA58</a><span>Le plateau d&#39;émission</span></th>
+        <td data-l="Taille"><strong>58 m²</strong><span>6 × 9,7 m</span><span class="surface" aria-hidden="true"><span style="--v:0.43"></span></span></td>
+        <td data-l="Hauteur"><strong>2,8 m</strong></td>
+        <td data-l="En semaine" data-prix><strong>425 € HT</strong><span>la journée</span></td>
+        <td data-l="Le week-end" data-prix><strong>490 € HT</strong><span>la journée</span></td>
+        <td data-l="Kit d&#39;éclairage" data-prix><strong>150 € HT</strong><span>par jour</span></td>
+        <td><a href="/contact?projet=loma58#devis" class="bouton bouton--petit" data-libelle="Contact" aria-label="Demander un devis pour le LOMA58">Devis</a></td>
+      </tr><tr>
+        <th scope="row"><a href="#studio-photo" data-sans-transition>Studio photo</a><span>Le studio photo</span></th>
+        <td data-l="Taille"><strong>Cyclo blanc</strong><span>fonds de couleur sur demande</span></td>
+        <td data-l="Hauteur"><strong>2,8 m</strong></td>
+        <td data-l="En semaine" data-prix><strong>60 € HT</strong><span>l&#39;heure, 3 h min.</span></td>
+        <td data-l="Le week-end" data-prix><strong>70 € HT</strong><span>l&#39;heure, 3 h min.</span></td>
+        <td data-l="Kit d&#39;éclairage" data-prix><strong>150 € HT</strong><span>par jour</span></td>
+        <td><a href="/contact?projet=studio-photo#devis" class="bouton bouton--petit" data-libelle="Contact" aria-label="Demander un devis pour le Studio photo">Devis</a></td>
+      </tr></tbody>
+    </table>
+  </div>
 </section>
 <section class="fiche-studio clair" id="loma135" aria-labelledby="titre-loma135">
   <div class="conteneur fiche-grille">
@@ -172,7 +209,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-plan">
         <p class="surtitre">Plan coté</p>
-        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA135">
+        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA135"><g transform="translate(13 4)">
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M10 10 H200 V294 H150"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M140 294 H10 V266"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M10 252 V10"/>
@@ -186,7 +223,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-legende" x="105" y="58" text-anchor="middle">Plateau 110 m²</text>
     <text class="plan-legende" x="105" y="74" text-anchor="middle">Hauteur 5 m</text>
     <text class="plan-petit" x="108" y="232" text-anchor="middle">Grid 9 × 6 m</text>
-    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></svg></div>
+    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></g></svg></div>
       </div>
     </div>
     <div class="fiche-texte">
@@ -217,14 +254,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-plan">
         <p class="surtitre">Plan coté</p>
-        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA58">
+        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA58"><g transform="translate(48 52)">
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M10 10 H130 V204 H112"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M100 204 H10 V180"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M10 166 V10"/>
     <text class="plan-cote" x="70" y="6" text-anchor="middle">6 m</text>
     <text class="plan-cote" x="138" y="107" transform="rotate(90 138 107)" text-anchor="middle">9,7 m</text>
     <text class="plan-legende" x="70" y="100" text-anchor="middle">58 m²</text>
-    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></svg></div>
+    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></g></svg></div>
       </div>
     </div>
     <div class="fiche-texte">
@@ -255,14 +292,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-plan">
         <p class="surtitre">Plan coté</p>
-        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 304" role="img" aria-label="Plan coté : Studio photo">
+        <div class="fiche-plan-svg" data-trace-defile><svg class="plan " viewBox="0 -4 250 342" role="img" aria-label="Plan coté : Studio photo"><g transform="translate(-6 26)">
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M20 140 H200"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-vert-clair" d="M150 140 H70 Q40 140 40 110 V84"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-mur" d="M30 140 V84"/>
     <path data-trait pathLength="1" data-effet="cotes" class="plan-fin" d="M210 140 V84"/>
     <text class="plan-cote" x="216" y="116" text-anchor="start">2,8 m</text>
     <text class="plan-legende" x="110" y="162" text-anchor="middle">Coupe du cyclo</text>
-    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></svg></div>
+    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></g></svg></div>
       </div>
     </div>
     <div class="fiche-texte">
@@ -359,7 +396,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 id="fin-studios" data-anime="lignes">Une date en tête ?</h2>
       <p>Dites-nous le studio, le jour et ce que vous tournez : on vous confirme la disponibilité et le devis.</p>
     </div>
-    <p class="bande-fin-actions"><a href="/contact#devis" class="bouton" data-libelle="Contact">Bloquer le plateau</a><a class="lien-fleche" href="tel:+33667003906">06 67 00 39 06</a></p>
+    <div class="bande-fin-actions">
+      <p class="bande-fin-choix"><span>Devis direct pour :</span><a href="/contact?projet=loma135#devis" class="puce-lien" data-libelle="Contact">LOMA135</a><a href="/contact?projet=loma58#devis" class="puce-lien" data-libelle="Contact">LOMA58</a><a href="/contact?projet=studio-photo#devis" class="puce-lien" data-libelle="Contact">Studio photo</a></p>
+      <p><a href="/contact#devis" class="bouton" data-libelle="Contact">Bloquer le plateau</a> <a class="lien-fleche" href="tel:+33667003906">06 67 00 39 06</a></p>
+    </div>
   </div>
 </section>
 </main>

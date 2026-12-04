@@ -22,7 +22,7 @@ export default (c) => {
     <span class="calque-scan" data-effet="table-tracante" aria-hidden="true"></span>
     <div class="calque-plans">
       ${S.map((s) => html`<a class="calque-plan" href="#${s.id}" data-sans-transition>
-        ${plan(s.id, { titre: c.s('studios.fiche.plan') + ' : ' + s.nom, classe: 'calque-svg' })}
+        ${plan(s.id, { titre: c.s('studios.fiche.plan') + ' : ' + s.nom, classe: 'calque-svg', echelle: s.id === 'loma135' })}
         <span class="calque-nom">${s.nom}</span>
       </a>`)}
     </div>
@@ -30,6 +30,28 @@ export default (c) => {
   </figure>
 </section>
 
+
+<section class="comparatif clair" id="comparer" aria-labelledby="comparer-titre">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 id="comparer-titre" data-anime="lignes">${c.t('studios.comparatif.titre')}</h2>
+      <p>${c.t('studios.comparatif.texte')}</p>
+    </div>
+    <table class="comparatif-table" data-effet="surfaces">
+      <caption class="visuellement-cache">${c.t('studios.comparatif.caption')}</caption>
+      <thead><tr><th scope="col">${c.t('studios.comparatif.studio')}</th><th scope="col">${c.t('studios.comparatif.taille')}</th><th scope="col">${c.t('studios.comparatif.hauteur')}</th><th scope="col">${c.t('studios.comparatif.semaine')}</th><th scope="col">${c.t('studios.comparatif.weekend')}</th><th scope="col">${c.t('studios.comparatif.kit')}</th><th scope="col"><span class="visuellement-cache">${c.t('studios.comparatif.choisir')}</span></th></tr></thead>
+      <tbody>${S.map((s) => html`<tr>
+        <th scope="row"><a href="#${s.id}" data-sans-transition>${s.nom}</a><span>${s.accroche}</span></th>
+        <td data-l="${c.s('studios.comparatif.taille')}"><strong>${s.comparatif.taille}</strong><span>${s.comparatif.detail}</span>${s.comparatif.barre ? html`<span class="surface" aria-hidden="true"><span style="--v:${s.comparatif.barre}"></span></span>` : ''}</td>
+        <td data-l="${c.s('studios.comparatif.hauteur')}"><strong>${s.comparatif.hauteur}</strong></td>
+        <td data-l="${c.s('studios.comparatif.semaine')}" data-prix><strong>${s.semaine}</strong><span>${s.comparatif.prixUnite}</span></td>
+        <td data-l="${c.s('studios.comparatif.weekend')}" data-prix><strong>${s.weekend}</strong><span>${s.comparatif.prixUnite}</span></td>
+        <td data-l="${c.s('studios.comparatif.kit')}" data-prix><strong>${s.kit}</strong><span>par jour</span></td>
+        <td>${c.lien('contact', { ancre: 'devis', params: `projet=${s.id}`, classe: 'bouton bouton--petit', texte: c.t('studios.comparatif.choisir'), attrs: `aria-label="${c.s('commun.devisPour', { nom: s.nom })}"` })}</td>
+      </tr>`)}</tbody>
+    </table>
+  </div>
+</section>
 ${S.map((s, i) => html`
 <section class="fiche-studio clair${i % 2 ? ' fiche-studio--inverse' : ''}" id="${s.id}" aria-labelledby="titre-${s.id}">
   <div class="conteneur fiche-grille">
@@ -102,7 +124,10 @@ ${S.map((s, i) => html`
       <h2 id="fin-studios" data-anime="lignes">${c.t('studios.fin.titre')}</h2>
       <p>${c.t('studios.fin.texte')}</p>
     </div>
-    <p class="bande-fin-actions">${c.lien('contact', { ancre: 'devis', classe: 'bouton', texte: c.t('studios.fin.action') })}<a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    <div class="bande-fin-actions">
+      <p class="bande-fin-choix"><span>${c.t('studios.fin.choix')}</span>${S.map((s) => c.lien('contact', { ancre: 'devis', params: `projet=${s.id}`, classe: 'puce-lien', texte: s.nom }))}</p>
+      <p>${c.lien('contact', { ancre: 'devis', classe: 'bouton', texte: c.t('studios.fin.action') })} <a class="lien-fleche" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    </div>
   </div>
 </section>`;
 };

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/league-spartan-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16161D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -173,7 +173,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 1</p>
           <h3 id="regie-loma135">LOMA135</h3>
           <p class="regie-accroche">Le grand plateau · Concerts, films, émissions, défilés</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA135">
+          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA135"><g transform="translate(13 4)">
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H200 V294 H150"/>
     <path data-trait pathLength="1" class="plan-mur" d="M140 294 H10 V266"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 252 V10"/>
@@ -187,7 +187,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-legende" x="105" y="58" text-anchor="middle">Plateau 110 m²</text>
     <text class="plan-legende" x="105" y="74" text-anchor="middle">Hauteur 5 m</text>
     <text class="plan-petit" x="108" y="232" text-anchor="middle">Grid 9 × 6 m</text>
-    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></svg>
+    <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></g></svg>
+          <ul class="regie-usages" aria-label="On y tourne"><li>Concerts et spectacles filmés en direct</li><li>Tournages de films</li><li>Émissions TV ou web sur plateau</li></ul>
           <p class="regie-prix" data-prix><strong>850 € HT</strong> la journée de 10 h, studio nu, en semaine · 980 € HT le week-end</p>
           <p class="regie-actions">
             <a href="/contact?projet=loma135#devis" class="bouton" data-libelle="Contact">Demander un devis pour le LOMA135</a>
@@ -197,14 +198,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 2</p>
           <h3 id="regie-loma58">LOMA58</h3>
           <p class="regie-accroche">Le plateau d&#39;émission · Podcasts, débats, interviews, tutos</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : LOMA58">
+          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA58"><g transform="translate(48 52)">
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H130 V204 H112"/>
     <path data-trait pathLength="1" class="plan-mur" d="M100 204 H10 V180"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 166 V10"/>
     <text class="plan-cote" x="70" y="6" text-anchor="middle">6 m</text>
     <text class="plan-cote" x="138" y="107" transform="rotate(90 138 107)" text-anchor="middle">9,7 m</text>
     <text class="plan-legende" x="70" y="100" text-anchor="middle">58 m²</text>
-    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></svg>
+    <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></g></svg>
+          <ul class="regie-usages" aria-label="On y tourne"><li>Podcasts filmés</li><li>Débats et tables rondes</li><li>Interviews et témoignages vidéo</li></ul>
           <p class="regie-prix" data-prix><strong>425 € HT</strong> la journée de 10 h, studio nu, en semaine · 490 € HT le week-end</p>
           <p class="regie-actions">
             <a href="/contact?projet=loma58#devis" class="bouton" data-libelle="Contact">Demander un devis pour le LOMA58</a>
@@ -214,14 +216,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 3</p>
           <h3 id="regie-studio-photo">Studio photo</h3>
           <p class="regie-accroche">Le studio photo · Portraits, produits, réseaux, books</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 304" role="img" aria-label="Plan coté : Studio photo">
+          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : Studio photo"><g transform="translate(-6 26)">
     <path data-trait pathLength="1" class="plan-mur" d="M20 140 H200"/>
     <path data-trait pathLength="1" class="plan-vert-clair" d="M150 140 H70 Q40 140 40 110 V84"/>
     <path data-trait pathLength="1" class="plan-mur" d="M30 140 V84"/>
     <path data-trait pathLength="1" class="plan-fin" d="M210 140 V84"/>
     <text class="plan-cote" x="216" y="116" text-anchor="start">2,8 m</text>
     <text class="plan-legende" x="110" y="162" text-anchor="middle">Coupe du cyclo</text>
-    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></svg>
+    <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></g></svg>
+          <ul class="regie-usages" aria-label="On y tourne"><li>Portraits</li><li>Shootings produits</li><li>Contenus pour les réseaux sociaux</li></ul>
           <p class="regie-prix" data-prix><strong>60 € HT</strong> l&#39;heure, 3 h minimum, studio nu, en semaine · 70 € HT le week-end</p>
           <p class="regie-actions">
             <a href="/contact?projet=studio-photo#devis" class="bouton" data-libelle="Contact">Demander un devis pour le Studio photo</a>
@@ -361,7 +364,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p>Cuisine, café et thé, Wi-Fi et parking compris. Prix hors taxes.</p>
     </div>
     <div class="espaces-cartes" data-anime="cascade">
-      <article class="carte-espace carte-espace--cowork">
+      <article class="carte-espace carte-espace--cowork" data-survol="incline" data-survol-force="4">
         <figure class="media carte-espace-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/coworking-1168.webp" srcset="/assets/images/coworking-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="Coworking" width="1168" height="730" loading="lazy" decoding="async">
@@ -377,7 +380,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="levier-prix" aria-live="polite" data-prix><span class="levier-valeur actif" data-i="0"><strong>17 € HT</strong> la journée, pour une personne</span><span class="levier-valeur" data-i="1"><strong>68 € HT</strong> 5 jours, pour une personne</span><span class="levier-valeur" data-i="2"><strong>204 € HT</strong> 4 semaines, pour une personne</span></p>
         </div>
       </article>
-      <article class="carte-espace">
+      <article class="carte-espace" data-survol="incline" data-survol-force="4">
         <figure class="media carte-espace-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/bureaux-1168.webp" srcset="/assets/images/bureaux-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="Bureaux" width="1168" height="730" loading="lazy" decoding="async">
@@ -387,7 +390,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p>De 10 à 27 m², pour une équipe ou un projet qui démarre</p>
         <p class="carte-prix" data-prix><strong>dès 300 € HT</strong> par mois, charges comprises</p>
       </article>
-      <article class="carte-espace">
+      <article class="carte-espace" data-survol="incline" data-survol-force="4">
         <figure class="media carte-espace-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/salle-reunion-1168.webp" srcset="/assets/images/salle-reunion-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="Salle de réunion" width="1168" height="730" loading="lazy" decoding="async">
@@ -439,7 +442,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <div class="piste" role="group" aria-label="Piste de montage : six formats">
       <span class="piste-tete" data-effet="piste-montage" aria-hidden="true"></span>
-      <button type="button" class="piste-clip actif" data-clip="0" aria-pressed="true" style="--l:1.2">Portraits</button><button type="button" class="piste-clip" data-clip="1" aria-pressed="false" style="--l:1">Reportages</button><button type="button" class="piste-clip" data-clip="2" aria-pressed="false" style="--l:0.9">Aftermovies</button><button type="button" class="piste-clip" data-clip="3" aria-pressed="false" style="--l:1.1">Captations</button><button type="button" class="piste-clip" data-clip="4" aria-pressed="false" style="--l:1.3">Films d&#39;entreprise</button><button type="button" class="piste-clip" data-clip="5" aria-pressed="false" style="--l:0.8">Publicités</button>
+      <button type="button" class="piste-clip actif" data-clip="0" aria-pressed="true" style="--l:1.2"><img class="piste-vignette" src="/assets/images/prod-portrait-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async"><span>Portraits</span></button><button type="button" class="piste-clip" data-clip="1" aria-pressed="false" style="--l:1"><img class="piste-vignette" src="/assets/images/prod-reportage-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async"><span>Reportages</span></button><button type="button" class="piste-clip" data-clip="2" aria-pressed="false" style="--l:0.9"><img class="piste-vignette" src="/assets/images/prod-aftermovie-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async"><span>Aftermovies</span></button><button type="button" class="piste-clip" data-clip="3" aria-pressed="false" style="--l:1.1"><img class="piste-vignette" src="/assets/images/prod-captation-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async"><span>Captations</span></button><button type="button" class="piste-clip" data-clip="4" aria-pressed="false" style="--l:1.3"><img class="piste-vignette" src="/assets/images/prod-entreprise-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async"><span>Films d&#39;entreprise</span></button><button type="button" class="piste-clip" data-clip="5" aria-pressed="false" style="--l:0.8"><span class="piste-vignette piste-vignette--mire" aria-hidden="true"></span><span>Publicités</span></button>
     </div>
   </div>
 </section>
@@ -454,7 +457,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="onair" data-effet="on-air" aria-hidden="true">On air</p>
     </div>
     <div class="ateliers-cartes" data-anime="cascade">
-      <article class="carte-atelier">
+      <article class="carte-atelier" data-survol="incline" data-survol-force="4">
         <figure class="media carte-atelier-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/atelier-fond-vert-1600.webp" srcset="/assets/images/atelier-fond-vert-1024.webp 1024w, /assets/images/atelier-fond-vert-1168.webp 1168w, /assets/images/atelier-fond-vert-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Le fond vert" width="1600" height="2000" loading="lazy" decoding="async">
@@ -462,7 +465,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>Le fond vert</h3>
         <p class="carte-atelier-sous">La magie des effets · 2 h</p>
-      </article><article class="carte-atelier">
+      </article><article class="carte-atelier" data-survol="incline" data-survol-force="4">
         <figure class="media carte-atelier-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/atelier-histoire-1600.webp" srcset="/assets/images/atelier-histoire-1024.webp 1024w, /assets/images/atelier-histoire-1168.webp 1168w, /assets/images/atelier-histoire-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="L&#39;histoire de l&#39;image" width="1600" height="2000" loading="lazy" decoding="async">
@@ -470,7 +473,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <h3>L&#39;histoire de l&#39;image</h3>
         <p class="carte-atelier-sous">Un voyage à travers les écrans · 2 h</p>
-      </article><article class="carte-atelier">
+      </article><article class="carte-atelier" data-survol="incline" data-survol-force="4">
         <figure class="media carte-atelier-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/atelier-plateau-1600.webp" srcset="/assets/images/atelier-plateau-1024.webp 1024w, /assets/images/atelier-plateau-1168.webp 1168w, /assets/images/atelier-plateau-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Le plateau TV" width="1600" height="1066" loading="lazy" decoding="async">

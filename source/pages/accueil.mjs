@@ -58,6 +58,7 @@ const regie = (c) => {
           <h3 id="regie-${s.id}">${s.nom}</h3>
           <p class="regie-accroche">${s.accroche} · ${s.usagesCourts}</p>
           ${plan(s.id, { titre: c.s('studios.fiche.plan') + ' : ' + s.nom, classe: 'regie-plan' })}
+          <ul class="regie-usages" aria-label="${c.s('accueil.regie.usages')}">${s.usages.slice(0, 3).map((u) => html`<li>${u}</li>`)}</ul>
           <p class="regie-prix" data-prix><strong>${s.semaine}</strong> ${s.unite}, ${c.s('commun.semaine').toLowerCase()} · ${s.weekend} ${c.s('commun.weekend').toLowerCase()}</p>
           <p class="regie-actions">
             ${c.lien('contact', { ancre: 'devis', params: `projet=${s.id}`, classe: 'bouton', texte: c.t('commun.devisPour', { nom: s.nom }) })}
@@ -118,7 +119,7 @@ const espaces = (c) => {
       <p>${c.t('accueil.espaces.texte')}</p>
     </div>
     <div class="espaces-cartes" data-anime="cascade">
-      <article class="carte-espace carte-espace--cowork">
+      <article class="carte-espace carte-espace--cowork" data-survol="incline" data-survol-force="4">
         ${c.media({ nom: 'coworking', alt: c.s('accueil.espaces.coworking'), classe: 'carte-espace-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
         <h3>${c.t('accueil.espaces.coworking')}</h3>
         <p>${c.t('accueil.espaces.coworkingDetail')}</p>
@@ -130,13 +131,13 @@ const espaces = (c) => {
           <p class="levier-prix" aria-live="polite" data-prix>${o.coworking.map((t, i) => html`<span class="levier-valeur${i === 0 ? ' actif' : ''}" data-i="${i}"><strong>${t.prix}</strong> ${t.detail}</span>`)}</p>
         </div>
       </article>
-      <article class="carte-espace">
+      <article class="carte-espace" data-survol="incline" data-survol-force="4">
         ${c.media({ nom: 'bureaux', alt: c.s('accueil.espaces.bureaux'), classe: 'carte-espace-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
         <h3>${c.t('accueil.espaces.bureaux')}</h3>
         <p>${c.t('accueil.espaces.bureauxDetail')}</p>
         <p class="carte-prix" data-prix><strong>${c.t('accueil.espaces.bureauxPrix')}</strong> ${c.t('accueil.espaces.bureauxUnite')}</p>
       </article>
-      <article class="carte-espace">
+      <article class="carte-espace" data-survol="incline" data-survol-force="4">
         ${c.media({ nom: 'salle-reunion', alt: c.s('accueil.espaces.salle'), classe: 'carte-espace-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
         <h3>${c.t('accueil.espaces.salle')}</h3>
         <p>${c.t('accueil.espaces.salleDetail')}</p>
@@ -169,7 +170,7 @@ const productions = (c) => {
   <div class="conteneur">
     <div class="piste" role="group" aria-label="${c.s('accueil.productions.piste')}">
       <span class="piste-tete" data-effet="piste-montage" aria-hidden="true"></span>
-      ${P.map((p, i) => html`<button type="button" class="piste-clip${i === 0 ? ' actif' : ''}" data-clip="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}" style="--l:${[1.2, 1, .9, 1.1, 1.3, .8][i]}">${p.titre}</button>`)}
+      ${P.map((p, i) => html`<button type="button" class="piste-clip${i === 0 ? ' actif' : ''}" data-clip="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}" style="--l:${[1.2, 1, .9, 1.1, 1.3, .8][i]}">${p.image ? html`<img class="piste-vignette" src="/assets/images/${p.image}-1024.webp" alt="" width="1024" height="1280" loading="lazy" decoding="async">` : html`<span class="piste-vignette piste-vignette--mire" aria-hidden="true"></span>`}<span>${p.titre}</span></button>`)}
     </div>
   </div>
 </section>`;
@@ -187,7 +188,7 @@ const education = (c) => html`
       <p class="onair" data-effet="on-air" aria-hidden="true">${c.t('accueil.education.antenne')}</p>
     </div>
     <div class="ateliers-cartes" data-anime="cascade">
-      ${c.donnees.offre.ateliers.map((a) => html`<article class="carte-atelier">
+      ${c.donnees.offre.ateliers.map((a) => html`<article class="carte-atelier" data-survol="incline" data-survol-force="4">
         ${c.media({ nom: a.image, alt: a.titre, classe: 'carte-atelier-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
         <h3>${a.titre}</h3>
         <p class="carte-atelier-sous">${a.sous}${a.duree ? ` · ${a.duree}` : ''}</p>

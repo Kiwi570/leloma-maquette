@@ -1,5 +1,18 @@
 # Le LOMA — journal des versions
 
+## v2 — 4 décembre 2026
+
+Audit qualitatif complet (expérience, organisation, visuels, animations), puis ajustements.
+- **Régie (accueil)** : les trois plans sont centrés dans leur cadre, toujours à la même échelle. Sous le plan, les usages du studio à l'antenne remplissent la fiche, qui paraissait vide pour le LOMA58 et le studio photo.
+- **Conducteur** : la colonne collante (titre et écran) tient désormais dans un écran de portable. Avant, le bas de l'écran était coupé en 1366 × 768.
+- **Productions** : chaque clip de la piste de montage montre sa vignette, comme dans un logiciel de montage. Sur téléphone, la tête de lecture suit la section au bon rythme et ne saute plus directement au dernier clip.
+- **Studios** : nouvelle section « Les trois studios en un coup d'œil ». Un tableau compare taille, hauteur, tarifs et kit, avec des barres de surface qui se remplissent à l'échelle et un bouton Devis par studio. Sur téléphone, ce sont des fiches. L'ouverture est plus grande, avec une barre d'échelle de 5 m sur la table traçante.
+- **Espaces de travail** : la salle de réunion est vue de dessus. Les 30 chaises se placent une à une autour de la grande table.
+- **Fins de page** : Studios et Espaces proposent des choix directs vers un devis prérempli (un studio, ou coworking, bureau, salle).
+- **Fond vert** : la Lune apparaît dans le fond vert incrusté, et l'incrustation se termine quand la photo est au centre de l'écran.
+- **Micro-interactions** : sur ordinateur, un collimateur de mise au point rouge suit la souris et s'ouvre sur les liens. Les cartes des espaces et des ateliers s'inclinent au survol.
+- **Téléphone** : pied de page compact sur deux colonnes, viseur de l'ouverture plus haut pour montrer la caméra entière.
+
 ## v1 — 4 décembre 2026
 
 La base de la maquette, direction « La régie ».

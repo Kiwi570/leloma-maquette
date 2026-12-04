@@ -90,7 +90,8 @@
       "sources": "Sources",
       "levier": "Levier de la régie",
       "voir": "Voir la fiche du studio",
-      "pourquoi": "Pour"
+      "pourquoi": "Pour",
+      "usages": "On y tourne"
     },
     "conducteur": {
       "surtitre": "Au programme",
@@ -186,7 +187,20 @@
     "fin": {
       "titre": "Une date en tête ?",
       "texte": "Dites-nous le studio, le jour et ce que vous tournez : on vous confirme la disponibilité et le devis.",
-      "action": "Bloquer le plateau"
+      "action": "Bloquer le plateau",
+      "choix": "Devis direct pour :"
+    },
+    "comparatif": {
+      "titre": "Les trois studios en un coup d'œil",
+      "texte": "Tarifs professionnels hors taxes, studio nu. Loge, cuisine, sanitaires et accès camion compris partout.",
+      "studio": "Studio",
+      "taille": "Taille",
+      "hauteur": "Hauteur",
+      "semaine": "En semaine",
+      "weekend": "Le week-end",
+      "kit": "Kit d'éclairage",
+      "choisir": "Devis",
+      "caption": "Comparatif des trois studios du LOMA"
     }
   },
   "espaces": {
@@ -216,7 +230,8 @@
       "texte": "Jusqu'à 30 personnes, avec vidéoprojecteur, écran TV et paperboard. Climatisée et chauffée.",
       "places": "30 places",
       "associations": "Associations : contactez-nous pour vos conditions.",
-      "action": "Réserver la salle"
+      "action": "Réserver la salle",
+      "table": "Plan de la salle de réunion : une grande table et 30 chaises"
     },
     "services": {
       "titre": "Compris dans chaque espace"
@@ -224,7 +239,8 @@
     "fin": {
       "titre": "Une table, un bureau ou une salle ?",
       "texte": "Dites-nous pour combien de personnes et à quelles dates.",
-      "action": "Demander un devis"
+      "action": "Demander un devis",
+      "choix": "Devis direct pour :"
     }
   },
   "education": {

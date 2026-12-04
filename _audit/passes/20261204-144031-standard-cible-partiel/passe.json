@@ -1,0 +1,17 @@
+{
+ "id": "20261204-144031-standard-cible-partiel",
+ "date": "2026-12-04T14:42:34.912Z",
+ "niveau": "standard",
+ "pages": "/,/studios",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 10,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
