@@ -108,10 +108,10 @@
    },
    "wouhaou": null,
    "audit": {
-    "niveau": "standard + passe des formats (complet mesures, écran) + relances ciblées",
+    "niveau": "complet (version finale) après standard, passe des formats et relances ciblées",
     "echecsPremierPassage": 103,
-    "passes": 6,
-    "minutesDePasses": 52,
+    "passes": 7,
+    "minutesDePasses": 97,
     "relances": 4,
     "corrections": [
      "textes des plans SVG à 12-15 px",
@@ -127,7 +127,7 @@
     ]
    },
    "effetsRetires": [],
-   "notes": "Moment construit en 5 min (régie, scène épinglée). Aperçu validé sans retouche."
+   "notes": "Moment construit en 5 min (régie, scène épinglée). Aperçu validé sans retouche. Audit complet de la version finale : 0 échec, Safari à vérifier sur le Mac. Note wouhaou : pas encore donnée (l'utilisateur ne l'a pas encore vue)."
   }
  ]
 }
