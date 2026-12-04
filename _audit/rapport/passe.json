@@ -1,16 +1,15 @@
 {
- "id": "20261204-144031-standard-cible-partiel",
- "date": "2026-12-04T14:42:34.912Z",
+ "id": "20261204-153721-standard-cible-partiel",
+ "date": "2026-12-04T15:37:50.862Z",
  "niveau": "standard",
- "pages": "/,/studios",
+ "pages": "/",
  "etapes": [
   "fichiers",
-  "mesures",
-  "mouvement"
+  "mesures"
  ],
- "version": "2",
+ "version": "3",
  "echecs": 0,
- "aRegarder": 10,
+ "aRegarder": 6,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

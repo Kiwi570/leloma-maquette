@@ -1,6 +1,6 @@
 /* Effets propres au LOMA (direction « La régie »). Chaque effet propre porte data-effet="nom-du-plan".
    Le socle gère l'ouverture, le voile en iris, l'en-tête, les boucles, les mesures et la bibliothèque d'effets. */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -41,38 +41,93 @@ function allerA(y) {
 }
 
 /* ———— LE MOMENT : la régie ————
-   Le défilement pousse le levier : LOMA135 à l'antenne, fondu vers le LOMA58, volet vers le studio photo.
-   Chaque plan coté se dessine quand son studio passe à l'antenne. Les boutons de source mènent au bon instant. */
+   Le défilement fait monter l'aperçu (PVW) de la source suivante ; au seuil, la régie coupe en temps réel :
+   fondu vers le LOMA58, volet vers le studio photo, la T-bar suit. Jamais d'image à moitié fondue à l'arrêt.
+   Pendant le défilement, le programme respire (lent travelling avant). La fiche entre, le plan coté se dessine,
+   les chiffres défilent jusqu'à leur valeur. Les boutons de source mènent au bon instant. */
+function compter(racine, reduit) {
+  $$('[data-compte]', racine).forEach((el) => {
+    const fin = el.dataset.compte, m = fin.match(/\d+(?:,\d+)?/);
+    if (!m || reduit) { el.textContent = fin; return; }
+    const val = parseFloat(m[0].replace(',', '.')), dec = (m[0].split(',')[1] || '').length, o = { v: 0 };
+    gsap.killTweensOf(el.__compte || {});
+    el.__compte = o;
+    gsap.to(o, { v: val, duration: 0.9, ease: 'power3.out', onUpdate: () => { el.textContent = fin.replace(m[0], o.v.toFixed(dec).replace('.', ',')); }, onComplete: () => { el.textContent = fin; } });
+  });
+}
 function regie() {
   const s = $('.regie');
   if (!s || !gsap || !ST()) return;
-  const imgs = $$('.regie-image', s), fiches = $$('.regie-fiche', s), chyrons = $$('.regie-chyron', s), sources = $$('.regie-source', s);
-  const poignee = $('.regie-poignee', s), levier = $('.regie-levier', s);
-  const traits = fiches.map((f) => $$('[data-trait]', f));
-  const SEUILS = [0.43, 0.77], CIBLES = [0.2, 0.6, 0.93];
-  let actif = 0;
-  const montrer = (i) => {
-    if (i === actif) return;
-    actif = i;
-    fiches.forEach((f, k) => f.classList.toggle('actif', k === i));
-    chyrons.forEach((f, k) => f.classList.toggle('actif', k === i));
-    sources.forEach((b, k) => { b.classList.toggle('antenne', k === i); b.setAttribute('aria-pressed', String(k === i)); });
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const imgs = $$('.regie-image', s), photos = imgs.map((f) => $('img', f)), fiches = $$('.regie-fiche', s), chyrons = $$('.regie-chyron', s);
+  const sources = $$('.regie-source', s), jauges = sources.map((b) => $('.regie-jauge', b));
+  const poignee = $('.regie-poignee', s), boite = $('.regie-levier-boite', s), auto = $('.regie-auto', s), bord = $('.regie-volet-bord', s);
+  const traits = fiches.map((f) => $$('[data-trait]', f)), grilles = fiches.map((f) => $('.plan-grille', f)), textes = fiches.map((f) => $$('.regie-plan text', f));
+  const SEUILS = [0.34, 0.67], BORNES = [0, 0.34, 0.67, 1], CIBLES = [0.12, 0.5, 0.86];
+  const course = () => (boite ? boite.clientHeight - poignee.offsetHeight - 16 : 0);
+  const zooms = photos.map((p) => (p ? gsap.quickTo(p, 'scale', { duration: 0.9, ease: 'power3.out' }) : () => {}));
+  let actif = 0, coupe = null;
+  if (auto) auto.dataset.repos = auto.textContent;
+
+  const dessiner = (i) => {
+    if (reduit) { gsap.set(traits[i], { strokeDashoffset: 0 }); return; }
+    gsap.fromTo(grilles[i], { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'power1.out' });
+    gsap.fromTo(traits[i], { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, stagger: 0.07, ease: 'power2.inOut', delay: 0.12 });
+    gsap.fromTo(textes[i], { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.05, delay: 0.55 });
   };
-  const course = () => (levier ? levier.clientHeight - poignee.offsetHeight - 16 : 0);
-  const tl = gsap.timeline({ defaults: { ease: 'none' } });
-  tl.to({}, { duration: 0.03 })
-    .fromTo(traits[0], { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.2, stagger: 0.015 }, 0.03)
-    .fromTo(poignee, { y: 0 }, { y: () => course(), duration: 0.12, ease: 'power1.inOut' }, 0.37)
-    .fromTo(imgs[1], { opacity: 0 }, { opacity: 1, duration: 0.12 }, 0.37)
-    .fromTo(traits[1], { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.16, stagger: 0.02 }, 0.46)
-    .fromTo(poignee, { y: () => course() }, { y: 0, duration: 0.12, ease: 'power1.inOut', immediateRender: false }, 0.71)
-    .fromTo(imgs[2], { clipPath: 'inset(0% 0% 0% 100%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.12 }, 0.71)
-    .fromTo(traits[2], { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.14, stagger: 0.02 }, 0.8)
-    .to({}, { duration: 0.06 }, 0.94);
+  const etat = (i) => {
+    fiches.forEach((f, k) => f.classList.toggle('actif', k === i));
+    sources.forEach((b, k) => { b.classList.toggle('antenne', k === i); b.classList.toggle('apercu', k === i + 1); b.setAttribute('aria-pressed', String(k === i)); });
+  };
+  const couper = (vers) => {
+    if (vers === actif) return;
+    const de = actif;
+    actif = vers;
+    if (coupe) coupe.progress(1).kill();
+    etat(vers);
+    const type = Math.min(de, vers) === 0 && Math.max(de, vers) === 1 ? 'fondu' : 'volet';
+    const entrant = imgs[vers];
+    imgs.forEach((im, k) => gsap.set(im, { zIndex: k === vers ? 2 : k === de ? 1 : 0 }));
+    if (photos[vers]) gsap.set(photos[vers], { scale: vers > de ? 1.02 : 1.09 });
+    const fin = () => imgs.forEach((im, k) => { if (k !== vers) gsap.set(im, { opacity: 0, clipPath: 'none' }); });
+    if (auto) { auto.textContent = auto.dataset[type]; auto.classList.add('actif'); }
+    coupe = gsap.timeline({ onComplete: () => { fin(); if (auto) { auto.classList.remove('actif'); auto.textContent = auto.dataset.repos; } } });
+    const duree = reduit ? 0 : 0.75;
+    if (type === 'fondu') {
+      coupe.fromTo(entrant, { opacity: 0, clipPath: 'none' }, { opacity: 1, duration: duree, ease: 'power2.inOut' }, 0);
+    } else {
+      const depuis = vers > de ? 'inset(0% 0% 0% 100%)' : 'inset(0% 100% 0% 0%)';
+      gsap.set(entrant, { opacity: 1 });
+      coupe.fromTo(entrant, { clipPath: depuis }, { clipPath: 'inset(0% 0% 0% 0%)', duration: duree, ease: 'power3.inOut' }, 0);
+      if (bord && !reduit) {
+        coupe.fromTo(bord, { left: vers > de ? '100%' : '0%', opacity: 1 }, { left: vers > de ? '0%' : '100%', duration: duree, ease: 'power3.inOut' }, 0)
+          .to(bord, { opacity: 0, duration: 0.15 }, duree - 0.05);
+      }
+    }
+    coupe.to(poignee, { y: vers % 2 ? course() : 0, duration: reduit ? 0 : 0.7, ease: 'power2.inOut' }, 0);
+    /* Le titre de l'ancien studio sort tout de suite, celui du nouveau entre quand l'image est passée. */
+    chyrons.forEach((f) => f.classList.remove('actif'));
+    coupe.call(() => chyrons.forEach((f, k) => f.classList.toggle('actif', k === vers)), null, reduit ? 0 : 0.42);
+    dessiner(vers);
+    compter(fiches[vers], reduit);
+  };
+
+  if (!reduit) { gsap.set(traits[0], { strokeDashoffset: 1 }); gsap.set(textes[0], { opacity: 0 }); }
+  ST().create({ trigger: s, start: 'top 55%', once: true, onEnter: () => { if (actif === 0) { dessiner(0); compter(fiches[0], reduit); } } });
   const st = ST().create({
-    trigger: s, start: 'top top', end: 'bottom bottom', scrub: 0.6, animation: tl, invalidateOnRefresh: true,
-    onUpdate: (self) => montrer(self.progress < SEUILS[0] ? 0 : self.progress < SEUILS[1] ? 1 : 2),
-    onRefresh: (self) => montrer(self.progress < SEUILS[0] ? 0 : self.progress < SEUILS[1] ? 1 : 2),
+    trigger: s, start: 'top top', end: 'bottom bottom', invalidateOnRefresh: true,
+    onUpdate: (self) => {
+      const p = self.progress, i = p < SEUILS[0] ? 0 : p < SEUILS[1] ? 1 : 2;
+      couper(i);
+      const local = Math.min(1, Math.max(0, (p - BORNES[i]) / (BORNES[i + 1] - BORNES[i])));
+      if (!reduit) zooms[i](1.02 + 0.07 * local);
+      jauges.forEach((j, k) => { if (j) j.style.setProperty('--plein', k === i + 1 ? local.toFixed(3) : '0'); });
+    },
+    onRefresh: (self) => {
+      const p = self.progress;
+      couper(p < SEUILS[0] ? 0 : p < SEUILS[1] ? 1 : 2);
+      gsap.set(poignee, { y: actif % 2 ? course() : 0 });
+    },
   });
   sources.forEach((b, i) => b.addEventListener('click', () => allerA(st.start + CIBLES[i] * (st.end - st.start))));
 }

@@ -89,9 +89,18 @@
       "programme": "Programme",
       "sources": "Sources",
       "levier": "Levier de la régie",
-      "voir": "Voir la fiche du studio",
+      "voir": "Voir la fiche",
       "pourquoi": "Pour",
-      "usages": "On y tourne"
+      "consigne": "Défilez, ou choisissez une caméra",
+      "apercu": "PVW",
+      "mix": "Mix",
+      "fondu": "Fondu",
+      "volet": "Volet",
+      "plan": "Plan au sol",
+      "coupe": "Coupe du cyclo",
+      "echelle": "1 carreau = 1 m",
+      "chiffres": "Mesures et tarif",
+      "devis": "Demander un devis"
     },
     "conducteur": {
       "surtitre": "Au programme",

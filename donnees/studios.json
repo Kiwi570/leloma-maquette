@@ -55,6 +55,27 @@
         "barre": 1,
         "hauteur": "5 m",
         "prixUnite": "la journée"
+      },
+      "regie": {
+        "chiffres": [
+          [
+            "Plateau",
+            "110 m²",
+            "135 m² en tout"
+          ],
+          [
+            "Hauteur",
+            "5 m",
+            "4,7 m sous le grid"
+          ],
+          [
+            "La journée",
+            "850 €",
+            "HT, en semaine"
+          ]
+        ],
+        "detail": "Journée de 10 h, studio nu · 980 € HT le week-end",
+        "vue": "plan"
       }
     },
     {
@@ -107,6 +128,27 @@
         "barre": 0.43,
         "hauteur": "2,8 m",
         "prixUnite": "la journée"
+      },
+      "regie": {
+        "chiffres": [
+          [
+            "Surface",
+            "58 m²",
+            "6 × 9,7 m"
+          ],
+          [
+            "Hauteur",
+            "2,8 m",
+            "sous plafond"
+          ],
+          [
+            "La journée",
+            "425 €",
+            "HT, en semaine"
+          ]
+        ],
+        "detail": "Journée de 10 h, studio nu · 490 € HT le week-end",
+        "vue": "plan"
       }
     },
     {
@@ -158,6 +200,27 @@
         "barre": 0,
         "hauteur": "2,8 m",
         "prixUnite": "l'heure, 3 h min."
+      },
+      "regie": {
+        "chiffres": [
+          [
+            "Fond",
+            "Cyclo",
+            "blanc, couleurs sur demande"
+          ],
+          [
+            "Hauteur",
+            "2,8 m",
+            "sous plafond"
+          ],
+          [
+            "L'heure",
+            "60 €",
+            "HT, en semaine"
+          ]
+        ],
+        "detail": "Studio nu, 3 h minimum · 70 € HT l'heure le week-end",
+        "vue": "coupe"
       }
     }
   ],

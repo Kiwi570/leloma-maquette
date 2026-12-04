@@ -1,5 +1,14 @@
 # Le LOMA — journal des versions
 
+## v3 — 4 décembre 2026
+
+La régie de l'accueil, retravaillée pour être plus fluide, plus lisible et plus proche d'une vraie régie.
+- **Passages joués en temps réel** : au lieu d'un fondu qui suit le doigt (et reste à moitié fait quand on s'arrête), la régie coupe d'un coup franc au bon moment : fondu vers le LOMA58, volet avec un liseré rouge vers le studio photo. La T-bar bouge pendant le passage et son étiquette affiche « Fondu » ou « Volet ».
+- **Aperçu (PVW)** : comme dans une vraie régie, la source suivante est en vert (PVW) et une jauge verte se remplit sous sa vignette pendant le défilement. Celle à l'antenne est en rouge (PGM). Les autres vignettes sont éteintes.
+- **Le programme respire** : l'image à l'antenne avance doucement pendant le défilement. L'ancien titre sort, puis le nouveau monte une fois l'image passée.
+- **Fiche de droite refaite** : en-tête de caméra (CAM 2 · LOMA58 · 02/03). Le plan coté est en grand sur une grille d'un mètre, avec des cotes lisibles. Le studio photo est montré en coupe, avec une silhouette pour l'échelle. Trois chiffres en grand (surface, hauteur, prix) défilent jusqu'à leur valeur, puis viennent le détail du week-end et deux actions sur une ligne. Les usages passent dans le bandeau du programme. Plus aucune information n'est répétée trois fois.
+- **Moins long** : la scène dure 3,4 écrans au lieu de 4,3, avec la consigne « Défilez, ou choisissez une caméra ».
+
 ## v2 — 4 décembre 2026
 
 Audit qualitatif complet (expérience, organisation, visuels, animations), puis ajustements.

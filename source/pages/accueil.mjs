@@ -34,47 +34,62 @@ const ouverture = (c) => html`
 
 const regie = (c) => {
   const S = c.donnees.studios.liste;
+  const n = String(S.length).padStart(2, '0');
   return html`
 <section class="regie" id="regie" data-moment data-scene data-entete-cache aria-labelledby="regie-titre">
   <div class="regie-cadre" data-collant>
     <header class="regie-barre">
       <p class="regie-surtitre"><span class="regie-rec" aria-hidden="true" data-boucle-css></span>${c.t('accueil.regie.surtitre')}</p>
       <h2 id="regie-titre">${c.t('accueil.regie.titre')}</h2>
+      <p class="regie-consigne">${c.t('accueil.regie.consigne')}</p>
       <p class="regie-tc" aria-hidden="true"><span data-tc>00:00:00:00</span></p>
     </header>
     <div class="regie-grille">
       <div class="regie-pgm" data-effet="regie">
         <p class="regie-etiquette" aria-hidden="true">PGM · ${c.t('accueil.regie.programme')}</p>
         ${S.map((s, i) => c.media({ nom: s.image, alt: c.s('accueil.regie.programme') + ' : ' + s.nom, cadrage: s.cadrage, classe: `regie-image regie-image--${i}`, sizes: '(max-width: 760px) 100vw, 62vw' }))}
+        <span class="regie-volet-bord" aria-hidden="true"></span>
         <div class="regie-trame" aria-hidden="true"></div>
         ${S.map((s, i) => html`<div class="regie-chyron${i === 0 ? ' actif' : ''}" data-i="${i}" aria-hidden="true">
           <p class="regie-chyron-nom">${s.nom}</p>
-          <p class="regie-chyron-ligne">${s.chyron.join('  ·  ')}</p>
+          <p class="regie-chyron-ligne">${s.accroche}  ·  ${s.usagesCourts}</p>
         </div>`)}
       </div>
       <div class="regie-fiches">
         ${S.map((s, i) => html`<article class="regie-fiche${i === 0 ? ' actif' : ''}" data-i="${i}" aria-labelledby="regie-${s.id}">
-          <p class="regie-cam"><span class="tally" aria-hidden="true"></span>${s.cam}</p>
-          <h3 id="regie-${s.id}">${s.nom}</h3>
-          <p class="regie-accroche">${s.accroche} · ${s.usagesCourts}</p>
-          ${plan(s.id, { titre: c.s('studios.fiche.plan') + ' : ' + s.nom, classe: 'regie-plan' })}
-          <ul class="regie-usages" aria-label="${c.s('accueil.regie.usages')}">${s.usages.slice(0, 3).map((u) => html`<li>${u}</li>`)}</ul>
-          <p class="regie-prix" data-prix><strong>${s.semaine}</strong> ${s.unite}, ${c.s('commun.semaine').toLowerCase()} · ${s.weekend} ${c.s('commun.weekend').toLowerCase()}</p>
+          <header class="regie-fiche-tete">
+            <p class="regie-cam"><span class="tally" aria-hidden="true"></span>${s.cam}</p>
+            <h3 id="regie-${s.id}">${s.nom}</h3>
+            <p class="regie-compte" aria-hidden="true">${String(i + 1).padStart(2, '0')} / ${n}</p>
+          </header>
+          <div class="regie-plan-cadre">
+            ${plan(s.id, { titre: c.s('studios.fiche.plan') + ' : ' + s.nom, classe: 'regie-plan', grille: true })}
+            <p class="regie-plan-legende">${c.t('accueil.regie.' + s.regie.vue)} · ${c.t('accueil.regie.echelle')}</p>
+          </div>
+          <dl class="regie-chiffres" aria-label="${c.s('accueil.regie.chiffres')}">
+            ${s.regie.chiffres.map(([l, v, d]) => html`<div><dt>${l}</dt><dd><strong data-compte="${v}">${v}</strong><span>${d}</span></dd></div>`)}
+          </dl>
+          <p class="regie-detail" data-prix>${s.regie.detail}</p>
           <p class="regie-actions">
-            ${c.lien('contact', { ancre: 'devis', params: `projet=${s.id}`, classe: 'bouton', texte: c.t('commun.devisPour', { nom: s.nom }) })}
-            ${c.lien('studios', { ancre: s.id, classe: 'lien-fleche', texte: c.t('accueil.regie.voir') })}
+            ${c.lien('contact', { ancre: 'devis', params: `projet=${s.id}`, classe: 'bouton', texte: html`${c.t('accueil.regie.devis')}<span class="visuellement-cache"> pour le ${s.nom}</span>` })}
+            ${c.lien('studios', { ancre: s.id, classe: 'lien-fleche', texte: html`${c.t('accueil.regie.voir')}<span class="visuellement-cache"> : ${s.nom}</span>` })}
           </p>
         </article>`)}
       </div>
       <div class="regie-pupitre">
         <div class="regie-sources" role="group" aria-label="${c.s('accueil.regie.sources')}">
-          ${S.map((s, i) => html`<button type="button" class="regie-source${i === 0 ? ' antenne' : ''}" data-aller="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">
-            ${c.media({ nom: s.image, alt: '', cadrage: s.cadrage, classe: 'regie-vignette', sizes: '200px' })}
+          ${S.map((s, i) => html`<button type="button" class="regie-source${i === 0 ? ' antenne' : i === 1 ? ' apercu' : ''}" data-aller="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">
+            <span class="regie-vignette-cadre">
+              ${c.media({ nom: s.image, alt: '', cadrage: s.cadrage, classe: 'regie-vignette', sizes: '200px' })}
+              <span class="regie-badge" aria-hidden="true"><span class="regie-badge-pgm">PGM</span><span class="regie-badge-pvw">${c.t('accueil.regie.apercu')}</span></span>
+              <span class="regie-jauge" aria-hidden="true"></span>
+            </span>
             <span class="regie-source-nom"><span class="tally" aria-hidden="true"></span>${s.cam} · ${s.nom}</span>
           </button>`)}
         </div>
         <div class="regie-levier" aria-hidden="true" title="${c.s('accueil.regie.levier')}">
-          <span class="regie-rail"></span><span class="regie-poignee" data-effet="levier"></span>
+          <span class="regie-levier-boite"><span class="regie-rail"></span><span class="regie-poignee" data-effet="levier"></span></span>
+          <span class="regie-auto" data-fondu="${c.s('accueil.regie.fondu')}" data-volet="${c.s('accueil.regie.volet')}">${c.t('accueil.regie.mix')}</span>
         </div>
       </div>
     </div>

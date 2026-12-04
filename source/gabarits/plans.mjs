@@ -34,20 +34,25 @@ const plans = {
     <path ${T} class="plan-vert-clair" d="M150 140 H70 Q40 140 40 110 V84"/>
     <path ${T} class="plan-mur" d="M30 140 V84"/>
     <path ${T} class="plan-fin" d="M210 140 V84"/>
+    <circle ${T} class="plan-personne" cx="122" cy="110" r="3.6"/>
+    <path ${T} class="plan-personne" d="M122 114 V127 M122 127 L118 140 M122 127 L126 140 M116 121 L122 116 L128 121"/>
     <text class="plan-cote" x="216" y="116" text-anchor="start">2,8 m</text>
     <text class="plan-legende" x="110" y="162" text-anchor="middle">Coupe du cyclo</text>
     <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text>`),
 };
 
 /* Chaque dessin est centré dans le même cadre (même échelle pour les trois studios). */
-const CENTRE = { loma135: '13 4', loma58: '48 52', 'studio-photo': '-6 26' };
+const CENTRE = { loma135: '13 4', loma58: '48 52', 'studio-photo': '-6 58' };
 const ECHELLE = brut('<g class="plan-echelle"><path d="M25 314 H125 M25 309 V319 M75 311 V317 M125 309 V319"/><text x="75" y="333" text-anchor="middle">5 m</text></g>');
 
-export function plan(id, { titre = '', classe = '', effet = '', echelle = false } = {}) {
+/* Grille d'un mètre (20 px), calée sur l'angle des murs et plus grande que le cadre qui la rogne. */
+const GRILLE = (id) => brut(`<defs><pattern id="grille-${id}" x="10" y="${id === 'studio-photo' ? 0 : 10}" width="20" height="20" patternUnits="userSpaceOnUse"><path class="plan-grille-trait" d="M20 0 H0 V20"/></pattern></defs><rect class="plan-grille" x="-610" y="-610" width="1460" height="1560" fill="url(#grille-${id})"/>`);
+
+export function plan(id, { titre = '', classe = '', effet = '', echelle = false, grille = false } = {}) {
   const dessin = plans[id];
   if (!dessin) return '';
   T = 'data-trait pathLength="1"' + (effet ? ` data-effet="${effet}"` : '');
-  const svg = html`<svg class="plan ${classe}" viewBox="0 -4 250 342" role="img" aria-label="${titre}"><g transform="translate(${brut(CENTRE[id] || '0 0')})">${dessin()}</g>${echelle ? ECHELLE : ''}</svg>`;
+  const svg = html`<svg class="plan plan--${id} ${classe}" viewBox="0 -4 250 342" role="img" aria-label="${titre}"><g transform="translate(${brut(CENTRE[id] || '0 0')})">${grille ? GRILLE(id) : ''}${dessin()}</g>${echelle ? ECHELLE : ''}</svg>`;
   T = 'data-trait pathLength="1"';
   return svg;
 }

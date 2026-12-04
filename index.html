@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2" data-curseur>
+<html lang="fr" data-v="3" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/league-spartan-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#16161D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -138,6 +138,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <header class="regie-barre">
       <p class="regie-surtitre"><span class="regie-rec" aria-hidden="true" data-boucle-css></span>La régie</p>
       <h2 id="regie-titre">Trois plateaux à l&#39;antenne</h2>
+      <p class="regie-consigne">Défilez, ou choisissez une caméra</p>
       <p class="regie-tc" aria-hidden="true"><span data-tc>00:00:00:00</span></p>
     </header>
     <div class="regie-grille">
@@ -156,24 +157,28 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/studio-photo-1600.webp" srcset="/assets/images/studio-photo-1024.webp 1024w, /assets/images/studio-photo-1168.webp 1168w, /assets/images/studio-photo-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Programme : Studio photo" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
+        <span class="regie-volet-bord" aria-hidden="true"></span>
         <div class="regie-trame" aria-hidden="true"></div>
         <div class="regie-chyron actif" data-i="0" aria-hidden="true">
           <p class="regie-chyron-nom">LOMA135</p>
-          <p class="regie-chyron-ligne">110 m² de plateau  ·  5 m sous plafond  ·  850 € HT la journée</p>
+          <p class="regie-chyron-ligne">Le grand plateau  ·  Concerts, films, émissions, défilés</p>
         </div><div class="regie-chyron" data-i="1" aria-hidden="true">
           <p class="regie-chyron-nom">LOMA58</p>
-          <p class="regie-chyron-ligne">58 m²  ·  2,8 m sous plafond  ·  425 € HT la journée</p>
+          <p class="regie-chyron-ligne">Le plateau d&#39;émission  ·  Podcasts, débats, interviews, tutos</p>
         </div><div class="regie-chyron" data-i="2" aria-hidden="true">
           <p class="regie-chyron-nom">Studio photo</p>
-          <p class="regie-chyron-ligne">Cyclo blanc  ·  2,8 m sous plafond  ·  60 € HT l&#39;heure</p>
+          <p class="regie-chyron-ligne">Le studio photo  ·  Portraits, produits, réseaux, books</p>
         </div>
       </div>
       <div class="regie-fiches">
         <article class="regie-fiche actif" data-i="0" aria-labelledby="regie-loma135">
-          <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 1</p>
-          <h3 id="regie-loma135">LOMA135</h3>
-          <p class="regie-accroche">Le grand plateau · Concerts, films, émissions, défilés</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA135"><g transform="translate(13 4)">
+          <header class="regie-fiche-tete">
+            <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 1</p>
+            <h3 id="regie-loma135">LOMA135</h3>
+            <p class="regie-compte" aria-hidden="true">01 / 03</p>
+          </header>
+          <div class="regie-plan-cadre">
+            <svg class="plan plan--loma135 regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA135"><g transform="translate(13 4)"><defs><pattern id="grille-loma135" x="10" y="10" width="20" height="20" patternUnits="userSpaceOnUse"><path class="plan-grille-trait" d="M20 0 H0 V20"/></pattern></defs><rect class="plan-grille" x="-610" y="-610" width="1460" height="1560" fill="url(#grille-loma135)"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H200 V294 H150"/>
     <path data-trait pathLength="1" class="plan-mur" d="M140 294 H10 V266"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 252 V10"/>
@@ -188,17 +193,24 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-legende" x="105" y="74" text-anchor="middle">Hauteur 5 m</text>
     <text class="plan-petit" x="108" y="232" text-anchor="middle">Grid 9 × 6 m</text>
     <text class="plan-petit" x="162" y="283" text-anchor="middle">Stock</text></g></svg>
-          <ul class="regie-usages" aria-label="On y tourne"><li>Concerts et spectacles filmés en direct</li><li>Tournages de films</li><li>Émissions TV ou web sur plateau</li></ul>
-          <p class="regie-prix" data-prix><strong>850 € HT</strong> la journée de 10 h, studio nu, en semaine · 980 € HT le week-end</p>
+            <p class="regie-plan-legende">Plan au sol · 1 carreau = 1 m</p>
+          </div>
+          <dl class="regie-chiffres" aria-label="Mesures et tarif">
+            <div><dt>Plateau</dt><dd><strong data-compte="110 m²">110 m²</strong><span>135 m² en tout</span></dd></div><div><dt>Hauteur</dt><dd><strong data-compte="5 m">5 m</strong><span>4,7 m sous le grid</span></dd></div><div><dt>La journée</dt><dd><strong data-compte="850 €">850 €</strong><span>HT, en semaine</span></dd></div>
+          </dl>
+          <p class="regie-detail" data-prix>Journée de 10 h, studio nu · 980 € HT le week-end</p>
           <p class="regie-actions">
-            <a href="/contact?projet=loma135#devis" class="bouton" data-libelle="Contact">Demander un devis pour le LOMA135</a>
-            <a href="/studios#loma135" class="lien-fleche" data-libelle="Studios">Voir la fiche du studio</a>
+            <a href="/contact?projet=loma135#devis" class="bouton" data-libelle="Contact">Demander un devis<span class="visuellement-cache"> pour le LOMA135</span></a>
+            <a href="/studios#loma135" class="lien-fleche" data-libelle="Studios">Voir la fiche<span class="visuellement-cache"> : LOMA135</span></a>
           </p>
         </article><article class="regie-fiche" data-i="1" aria-labelledby="regie-loma58">
-          <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 2</p>
-          <h3 id="regie-loma58">LOMA58</h3>
-          <p class="regie-accroche">Le plateau d&#39;émission · Podcasts, débats, interviews, tutos</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA58"><g transform="translate(48 52)">
+          <header class="regie-fiche-tete">
+            <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 2</p>
+            <h3 id="regie-loma58">LOMA58</h3>
+            <p class="regie-compte" aria-hidden="true">02 / 03</p>
+          </header>
+          <div class="regie-plan-cadre">
+            <svg class="plan plan--loma58 regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : LOMA58"><g transform="translate(48 52)"><defs><pattern id="grille-loma58" x="10" y="10" width="20" height="20" patternUnits="userSpaceOnUse"><path class="plan-grille-trait" d="M20 0 H0 V20"/></pattern></defs><rect class="plan-grille" x="-610" y="-610" width="1460" height="1560" fill="url(#grille-loma58)"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 10 H130 V204 H112"/>
     <path data-trait pathLength="1" class="plan-mur" d="M100 204 H10 V180"/>
     <path data-trait pathLength="1" class="plan-mur" d="M10 166 V10"/>
@@ -206,59 +218,85 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <text class="plan-cote" x="138" y="107" transform="rotate(90 138 107)" text-anchor="middle">9,7 m</text>
     <text class="plan-legende" x="70" y="100" text-anchor="middle">58 m²</text>
     <text class="plan-legende" x="70" y="116" text-anchor="middle">Hauteur 2,8 m</text></g></svg>
-          <ul class="regie-usages" aria-label="On y tourne"><li>Podcasts filmés</li><li>Débats et tables rondes</li><li>Interviews et témoignages vidéo</li></ul>
-          <p class="regie-prix" data-prix><strong>425 € HT</strong> la journée de 10 h, studio nu, en semaine · 490 € HT le week-end</p>
+            <p class="regie-plan-legende">Plan au sol · 1 carreau = 1 m</p>
+          </div>
+          <dl class="regie-chiffres" aria-label="Mesures et tarif">
+            <div><dt>Surface</dt><dd><strong data-compte="58 m²">58 m²</strong><span>6 × 9,7 m</span></dd></div><div><dt>Hauteur</dt><dd><strong data-compte="2,8 m">2,8 m</strong><span>sous plafond</span></dd></div><div><dt>La journée</dt><dd><strong data-compte="425 €">425 €</strong><span>HT, en semaine</span></dd></div>
+          </dl>
+          <p class="regie-detail" data-prix>Journée de 10 h, studio nu · 490 € HT le week-end</p>
           <p class="regie-actions">
-            <a href="/contact?projet=loma58#devis" class="bouton" data-libelle="Contact">Demander un devis pour le LOMA58</a>
-            <a href="/studios#loma58" class="lien-fleche" data-libelle="Studios">Voir la fiche du studio</a>
+            <a href="/contact?projet=loma58#devis" class="bouton" data-libelle="Contact">Demander un devis<span class="visuellement-cache"> pour le LOMA58</span></a>
+            <a href="/studios#loma58" class="lien-fleche" data-libelle="Studios">Voir la fiche<span class="visuellement-cache"> : LOMA58</span></a>
           </p>
         </article><article class="regie-fiche" data-i="2" aria-labelledby="regie-studio-photo">
-          <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 3</p>
-          <h3 id="regie-studio-photo">Studio photo</h3>
-          <p class="regie-accroche">Le studio photo · Portraits, produits, réseaux, books</p>
-          <svg class="plan regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : Studio photo"><g transform="translate(-6 26)">
+          <header class="regie-fiche-tete">
+            <p class="regie-cam"><span class="tally" aria-hidden="true"></span>CAM 3</p>
+            <h3 id="regie-studio-photo">Studio photo</h3>
+            <p class="regie-compte" aria-hidden="true">03 / 03</p>
+          </header>
+          <div class="regie-plan-cadre">
+            <svg class="plan plan--studio-photo regie-plan" viewBox="0 -4 250 342" role="img" aria-label="Plan coté : Studio photo"><g transform="translate(-6 58)"><defs><pattern id="grille-studio-photo" x="10" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><path class="plan-grille-trait" d="M20 0 H0 V20"/></pattern></defs><rect class="plan-grille" x="-610" y="-610" width="1460" height="1560" fill="url(#grille-studio-photo)"/>
     <path data-trait pathLength="1" class="plan-mur" d="M20 140 H200"/>
     <path data-trait pathLength="1" class="plan-vert-clair" d="M150 140 H70 Q40 140 40 110 V84"/>
     <path data-trait pathLength="1" class="plan-mur" d="M30 140 V84"/>
     <path data-trait pathLength="1" class="plan-fin" d="M210 140 V84"/>
+    <circle data-trait pathLength="1" class="plan-personne" cx="122" cy="110" r="3.6"/>
+    <path data-trait pathLength="1" class="plan-personne" d="M122 114 V127 M122 127 L118 140 M122 127 L126 140 M116 121 L122 116 L128 121"/>
     <text class="plan-cote" x="216" y="116" text-anchor="start">2,8 m</text>
     <text class="plan-legende" x="110" y="162" text-anchor="middle">Coupe du cyclo</text>
     <text class="plan-petit" x="110" y="178" text-anchor="middle">Fonds de couleur sur demande</text></g></svg>
-          <ul class="regie-usages" aria-label="On y tourne"><li>Portraits</li><li>Shootings produits</li><li>Contenus pour les réseaux sociaux</li></ul>
-          <p class="regie-prix" data-prix><strong>60 € HT</strong> l&#39;heure, 3 h minimum, studio nu, en semaine · 70 € HT le week-end</p>
+            <p class="regie-plan-legende">Coupe du cyclo · 1 carreau = 1 m</p>
+          </div>
+          <dl class="regie-chiffres" aria-label="Mesures et tarif">
+            <div><dt>Fond</dt><dd><strong data-compte="Cyclo">Cyclo</strong><span>blanc, couleurs sur demande</span></dd></div><div><dt>Hauteur</dt><dd><strong data-compte="2,8 m">2,8 m</strong><span>sous plafond</span></dd></div><div><dt>L&#39;heure</dt><dd><strong data-compte="60 €">60 €</strong><span>HT, en semaine</span></dd></div>
+          </dl>
+          <p class="regie-detail" data-prix>Studio nu, 3 h minimum · 70 € HT l&#39;heure le week-end</p>
           <p class="regie-actions">
-            <a href="/contact?projet=studio-photo#devis" class="bouton" data-libelle="Contact">Demander un devis pour le Studio photo</a>
-            <a href="/studios#studio-photo" class="lien-fleche" data-libelle="Studios">Voir la fiche du studio</a>
+            <a href="/contact?projet=studio-photo#devis" class="bouton" data-libelle="Contact">Demander un devis<span class="visuellement-cache"> pour le Studio photo</span></a>
+            <a href="/studios#studio-photo" class="lien-fleche" data-libelle="Studios">Voir la fiche<span class="visuellement-cache"> : Studio photo</span></a>
           </p>
         </article>
       </div>
       <div class="regie-pupitre">
         <div class="regie-sources" role="group" aria-label="Sources">
           <button type="button" class="regie-source antenne" data-aller="0" aria-pressed="true">
-            <figure class="media regie-vignette" style="--cadrage:58% 55%">
+            <span class="regie-vignette-cadre">
+              <figure class="media regie-vignette" style="--cadrage:58% 55%">
   <picture>
     <img src="/assets/images/studio-135-1600.webp" srcset="/assets/images/studio-135-1024.webp 1024w, /assets/images/studio-135-1168.webp 1168w, /assets/images/studio-135-1600.webp 1600w" sizes="200px" alt="" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
+              <span class="regie-badge" aria-hidden="true"><span class="regie-badge-pgm">PGM</span><span class="regie-badge-pvw">PVW</span></span>
+              <span class="regie-jauge" aria-hidden="true"></span>
+            </span>
             <span class="regie-source-nom"><span class="tally" aria-hidden="true"></span>CAM 1 · LOMA135</span>
-          </button><button type="button" class="regie-source" data-aller="1" aria-pressed="false">
-            <figure class="media regie-vignette" style="--cadrage:50% 50%">
+          </button><button type="button" class="regie-source apercu" data-aller="1" aria-pressed="false">
+            <span class="regie-vignette-cadre">
+              <figure class="media regie-vignette" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/studio-58-1600.webp" srcset="/assets/images/studio-58-1024.webp 1024w, /assets/images/studio-58-1168.webp 1168w, /assets/images/studio-58-1600.webp 1600w" sizes="200px" alt="" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
+              <span class="regie-badge" aria-hidden="true"><span class="regie-badge-pgm">PGM</span><span class="regie-badge-pvw">PVW</span></span>
+              <span class="regie-jauge" aria-hidden="true"></span>
+            </span>
             <span class="regie-source-nom"><span class="tally" aria-hidden="true"></span>CAM 2 · LOMA58</span>
           </button><button type="button" class="regie-source" data-aller="2" aria-pressed="false">
-            <figure class="media regie-vignette" style="--cadrage:40% 45%">
+            <span class="regie-vignette-cadre">
+              <figure class="media regie-vignette" style="--cadrage:40% 45%">
   <picture>
     <img src="/assets/images/studio-photo-1600.webp" srcset="/assets/images/studio-photo-1024.webp 1024w, /assets/images/studio-photo-1168.webp 1168w, /assets/images/studio-photo-1600.webp 1600w" sizes="200px" alt="" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
+              <span class="regie-badge" aria-hidden="true"><span class="regie-badge-pgm">PGM</span><span class="regie-badge-pvw">PVW</span></span>
+              <span class="regie-jauge" aria-hidden="true"></span>
+            </span>
             <span class="regie-source-nom"><span class="tally" aria-hidden="true"></span>CAM 3 · Studio photo</span>
           </button>
         </div>
         <div class="regie-levier" aria-hidden="true" title="Levier de la régie">
-          <span class="regie-rail"></span><span class="regie-poignee" data-effet="levier"></span>
+          <span class="regie-levier-boite"><span class="regie-rail"></span><span class="regie-poignee" data-effet="levier"></span></span>
+          <span class="regie-auto" data-fondu="Fondu" data-volet="Volet">Mix</span>
         </div>
       </div>
     </div>
