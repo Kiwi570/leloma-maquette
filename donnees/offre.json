@@ -1,0 +1,46 @@
+{
+  "conducteur": [
+    { "cle": "studios", "titre": "Studios", "texte": "Trois plateaux à louer à la journée ou à l'heure, avec loge, cuisine et camion jusqu'à l'intérieur.", "image": "regie-concert", "page": "studios", "ancre": "" },
+    { "cle": "espaces", "titre": "Espaces de travail", "texte": "Un coworking de 35 m², des bureaux de 10 à 27 m² et une salle de réunion pour 30 personnes.", "image": "coworking-salon", "page": "espaces-de-travail", "ancre": "" },
+    { "cle": "productions", "titre": "Productions", "texte": "Portraits, reportages, captations, films d'entreprise, publicités : on tourne aussi pour vous.", "image": "prod-portrait", "page": "accueil", "ancre": "productions" },
+    { "cle": "education", "titre": "Éducation à l'image", "texte": "Des ateliers pour enfants et adultes : fond vert, histoire de l'image, plateau TV.", "image": "ateliers-plateau", "page": "education-a-l-image", "ancre": "" },
+    { "cle": "materiel", "titre": "Location de matériel", "texte": "Du matériel et des accessoires pour vos tournages et vos événements, sur demande.", "image": "studio-135-grid", "page": "contact", "ancre": "devis", "params": "projet=materiel" }
+  ],
+  "coworking": [
+    { "cle": "jour", "libelle": "1 jour", "prix": "17 € HT", "detail": "la journée, pour une personne" },
+    { "cle": "semaine", "libelle": "1 semaine", "prix": "68 € HT", "detail": "5 jours, pour une personne" },
+    { "cle": "mois", "libelle": "1 mois", "prix": "204 € HT", "detail": "4 semaines, pour une personne" }
+  ],
+  "salle": [
+    { "cle": "demi", "libelle": "Demi-journée", "prix": "220 € HT", "detail": "4 h" },
+    { "cle": "journee", "libelle": "Journée", "prix": "400 € HT", "detail": "8 h" },
+    { "cle": "semaine", "libelle": "Semaine", "prix": "1 600 € HT", "detail": "5 jours" }
+  ],
+  "services": ["Cuisine", "Sanitaires", "Café et thé", "Wi-Fi", "Parking"],
+  "productions": [
+    { "titre": "Portraits", "texte": "Une personne, son parcours, ses idées et son énergie, mis en valeur en vidéo.", "image": "prod-portrait" },
+    { "titre": "Reportages", "texte": "Sur le terrain, au plus près des gens qui font et des images du réel.", "image": "prod-reportage" },
+    { "titre": "Aftermovies", "texte": "Le film qui garde l'énergie et les temps forts de votre événement.", "image": "prod-aftermovie" },
+    { "titre": "Captations", "texte": "Votre événement filmé et diffusé fidèlement, en direct ou en différé.", "image": "prod-captation" },
+    { "titre": "Films d'entreprise", "texte": "Qui vous êtes, ce que vous faites, et pourquoi ça compte.", "image": "prod-entreprise" },
+    { "titre": "Publicités", "texte": "Du tournage au montage, habillage compris.", "image": "" }
+  ],
+  "ateliers": [
+    { "id": "fond-vert", "titre": "Le fond vert", "sous": "La magie des effets", "texte": "Des stories aux blockbusters, les images truquées sont partout. En 2 h, on découvre les effets spéciaux du cinéma et de la télé, on tourne devant le fond vert et on apprend à décoder ce qu'on regarde.", "duree": "2 h", "public": "Petits et grands curieux", "image": "atelier-fond-vert" },
+    { "id": "histoire", "titre": "L'histoire de l'image", "sous": "Un voyage à travers les écrans", "texte": "Du feu de camp préhistorique aux plateformes de streaming, en passant par l'invention du cinéma, le Super 8 et la VHS. On manipule de vrais objets et on réfléchit à notre façon de regarder les images aujourd'hui.", "duree": "2 h", "public": "Atelier ludique et interactif", "image": "atelier-histoire" },
+    { "id": "plateau", "titre": "Le plateau TV", "sous": "De l'autre côté de l'écran", "texte": "Bienvenue dans les coulisses d'un vrai plateau : caméras, régie, micros, lumière et tous les métiers. Chacun prend un rôle, on crée sa propre émission et on comprend le direct. Un peu chaotique, comme à la télé.", "duree": "", "public": "Atelier immersif", "image": "atelier-plateau" }
+  ],
+  "frise": ["Feu de camp", "Cinéma", "Super 8", "VHS", "Streaming"],
+  "roles": ["Présentateur", "Cadreur", "Technicien", "Invité surprise"],
+  "projets": [
+    { "valeur": "loma135", "libelle": "Studio LOMA135" },
+    { "valeur": "loma58", "libelle": "Studio LOMA58" },
+    { "valeur": "studio-photo", "libelle": "Studio photo" },
+    { "valeur": "coworking", "libelle": "Coworking" },
+    { "valeur": "bureau", "libelle": "Bureau" },
+    { "valeur": "salle", "libelle": "Salle de réunion" },
+    { "valeur": "production", "libelle": "Production vidéo" },
+    { "valeur": "atelier", "libelle": "Atelier d'éducation à l'image" },
+    { "valeur": "materiel", "libelle": "Location de matériel" }
+  ]
+}

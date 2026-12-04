@@ -1,0 +1,2077 @@
+{
+  "grok/ouverture-camera": {
+    "nom": "grok/ouverture-camera",
+    "source": "recu/grok/ouverture-camera.jpg",
+    "role": "ouverture",
+    "alt": "Caméra de plateau dans un studio plongé dans le noir, voyant rouge allumé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "044b078c044b1594",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "80% 56%"
+    },
+    "cadrage": "86% 49%",
+    "sujet": {
+      "x": 53.1,
+      "y": 13.6,
+      "l": 43.8,
+      "h": 68.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ouverture-camera-640.webp",
+      "grok/ouverture-camera-1280.webp",
+      "grok/ouverture-camera-1920.webp",
+      "grok/ouverture-camera-mobile-640.webp",
+      "grok/ouverture-camera-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ouverture-camera-640.webp": 16272,
+      "grok/ouverture-camera-1280.webp": 48880,
+      "grok/ouverture-camera-1920.webp": 82812,
+      "grok/ouverture-camera-mobile-640.webp": 38034,
+      "grok/ouverture-camera-mobile-1080.webp": 77518
+    },
+    "media": "c.media({ nom: 'grok/ouverture-camera', alt: \"Caméra de plateau dans un studio plongé dans le noir, voyant rouge allumé\", cadrage: '86% 49%', cadrageMobile: '80% 56%', sizes: '100vw', priorite: true })"
+  },
+  "grok/kit-eclairage": {
+    "nom": "grok/kit-eclairage",
+    "source": "recu/grok/kit-eclairage.jpg",
+    "role": "section-fond",
+    "alt": "Projecteurs de cinéma accrochés à une structure, faisceaux dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3f5054bfd013d0df",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "62% 53%",
+    "sujet": {
+      "x": 46.9,
+      "y": 27.8,
+      "l": 28.1,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/kit-eclairage-640.webp",
+      "grok/kit-eclairage-1280.webp",
+      "grok/kit-eclairage-1920.webp",
+      "grok/kit-eclairage-2560.webp",
+      "grok/kit-eclairage-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/kit-eclairage-640.webp": 9314,
+      "grok/kit-eclairage-1280.webp": 26164,
+      "grok/kit-eclairage-1920.webp": 44784,
+      "grok/kit-eclairage-2560.webp": 63232,
+      "grok/kit-eclairage-mobile-640.webp": 28738
+    },
+    "media": "c.media({ nom: 'grok/kit-eclairage', alt: \"Projecteurs de cinéma accrochés à une structure, faisceaux dans la brume\", cadrage: '62% 53%', cadrageMobile: '50% 53%', sizes: '100vw' })"
+  },
+  "grok/espaces-bureau": {
+    "nom": "grok/espaces-bureau",
+    "source": "recu/grok/espaces-bureau.jpg",
+    "role": "ouverture",
+    "alt": "Table de travail au matin : ordinateur portable, carnet, café et casque audio",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7fca6a4373900a1f",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "38% 46%"
+    },
+    "cadrage": "74% 32%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 90.6,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/espaces-bureau-640.webp",
+      "grok/espaces-bureau-1280.webp",
+      "grok/espaces-bureau-1920.webp",
+      "grok/espaces-bureau-mobile-640.webp",
+      "grok/espaces-bureau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/espaces-bureau-640.webp": 18552,
+      "grok/espaces-bureau-1280.webp": 44488,
+      "grok/espaces-bureau-1920.webp": 73096,
+      "grok/espaces-bureau-mobile-640.webp": 38342,
+      "grok/espaces-bureau-mobile-1080.webp": 76570
+    },
+    "media": "c.media({ nom: 'grok/espaces-bureau', alt: \"Table de travail au matin : ordinateur portable, carnet, café et casque audio\", cadrage: '74% 32%', cadrageMobile: '38% 46%', sizes: '100vw', priorite: true })"
+  },
+  "studio-135": {
+    "nom": "studio-135",
+    "source": "recu/site/leloma-recu/studios-leloma-4.jpg",
+    "role": "galerie",
+    "alt": "Le LOMA135 : grand plateau sous sa structure lumière, fond vert au fond",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a062cee1fc31f7b1",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 50%",
+    "sujet": {
+      "x": 41.2,
+      "y": 38.8,
+      "l": 33.8,
+      "h": 26.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 171,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-135-1024.webp",
+      "studio-135-1168.webp",
+      "studio-135-1600.webp"
+    ],
+    "poids": {
+      "studio-135-1024.webp": 39786,
+      "studio-135-1168.webp": 47728,
+      "studio-135-1600.webp": 70512
+    },
+    "media": "c.media({ nom: 'studio-135', alt: \"Le LOMA135 : grand plateau sous sa structure lumière, fond vert au fond\", cadrage: '58% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "studio-58": {
+    "nom": "studio-58",
+    "source": "recu/site/leloma-recu/loma58-4.jpg",
+    "role": "galerie",
+    "alt": "Le LOMA58 éclairé en bleu, plateau d'émission avec son bureau blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c49d15c53cba9978",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 36.8,
+      "y": 29.8,
+      "l": 25,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 128,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-58-1024.webp",
+      "studio-58-1168.webp",
+      "studio-58-1600.webp"
+    ],
+    "poids": {
+      "studio-58-1024.webp": 28744,
+      "studio-58-1168.webp": 34362,
+      "studio-58-1600.webp": 51068
+    },
+    "media": "c.media({ nom: 'studio-58', alt: \"Le LOMA58 éclairé en bleu, plateau d'émission avec son bureau blanc\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "studio-photo": {
+    "nom": "studio-photo",
+    "source": "recu/net/studio-photo-net.jpg",
+    "role": "galerie",
+    "alt": "Le studio photo : fond blanc en cyclo, rouleaux de fonds de couleur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5427a5610e4f1422",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 93,
+      "width": 1660,
+      "height": 934,
+      "source": [
+        1660,
+        1245
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-photo-1024.webp",
+      "studio-photo-1168.webp",
+      "studio-photo-1600.webp"
+    ],
+    "poids": {
+      "studio-photo-1024.webp": 24944,
+      "studio-photo-1168.webp": 30232,
+      "studio-photo-1600.webp": 45378
+    },
+    "media": "c.media({ nom: 'studio-photo', alt: \"Le studio photo : fond blanc en cyclo, rouleaux de fonds de couleur\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "regie-concert": {
+    "nom": "regie-concert",
+    "source": "recu/site/leloma-recu/studios-leloma-2.jpg",
+    "role": "galerie",
+    "alt": "Régie d'une captation de concert : écrans de contrôle et mélangeur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "389d84e7355ad4a1",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "35% 60%",
+    "sujet": {
+      "x": 88.2,
+      "y": 12.3,
+      "l": 11.8,
+      "h": 32
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 4,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1129
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "regie-concert-1024.webp",
+      "regie-concert-1168.webp",
+      "regie-concert-1600.webp"
+    ],
+    "poids": {
+      "regie-concert-1024.webp": 52768,
+      "regie-concert-1168.webp": 61770,
+      "regie-concert-1600.webp": 90698
+    },
+    "media": "c.media({ nom: 'regie-concert', alt: \"Régie d'une captation de concert : écrans de contrôle et mélangeur\", cadrage: '35% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "coworking-salon": {
+    "nom": "coworking-salon",
+    "source": "recu/site/leloma-recu/espaces-travail-leloma-2.jpg",
+    "role": "carte-service",
+    "alt": "Coin salon et grandes tables de l'espace de coworking",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cfc1aa1024a603fe",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "59% 50%",
+    "sujet": {
+      "x": 38.2,
+      "y": 31.4,
+      "l": 39.7,
+      "h": 37.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "coworking-salon-1168.webp"
+    ],
+    "poids": {
+      "coworking-salon-1168.webp": 83620
+    },
+    "media": "c.media({ nom: 'coworking-salon', alt: \"Coin salon et grandes tables de l'espace de coworking\", cadrage: '59% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "coworking": {
+    "nom": "coworking",
+    "source": "recu/site/leloma-recu/coworking-reservation-obligatoire-merci.jpg",
+    "role": "carte-service",
+    "alt": "Espace de coworking du LOMA",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3828b43826763850",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 11.2,
+      "y": 23.5,
+      "l": 74.6,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 151,
+      "top": 0,
+      "width": 1538,
+      "height": 961,
+      "source": [
+        2000,
+        961
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "coworking-1168.webp"
+    ],
+    "poids": {
+      "coworking-1168.webp": 98030
+    },
+    "media": "c.media({ nom: 'coworking', alt: \"Espace de coworking du LOMA\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "bureaux": {
+    "nom": "bureaux",
+    "source": "recu/site/leloma-recu/bureaux.jpg",
+    "role": "carte-service",
+    "alt": "Un bureau fermé du LOMA, cloisons vitrées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "611559771575b2b6",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 26.5,
+      "y": 34.2,
+      "l": 44.1,
+      "h": 33.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bureaux-1168.webp"
+    ],
+    "poids": {
+      "bureaux-1168.webp": 77688
+    },
+    "media": "c.media({ nom: 'bureaux', alt: \"Un bureau fermé du LOMA, cloisons vitrées\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "salle-reunion": {
+    "nom": "salle-reunion",
+    "source": "recu/site/leloma-recu/salle-reunion.jpg",
+    "role": "carte-service",
+    "alt": "Salle de réunion du LOMA, tables et chaises de couleur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b706750564dae1e4",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "59% 41%",
+    "sujet": {
+      "x": 35.3,
+      "y": 28.1,
+      "l": 48.5,
+      "h": 26.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1496
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-reunion-1168.webp"
+    ],
+    "poids": {
+      "salle-reunion-1168.webp": 76206
+    },
+    "media": "c.media({ nom: 'salle-reunion', alt: \"Salle de réunion du LOMA, tables et chaises de couleur\", cadrage: '59% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "prod-portrait": {
+    "nom": "prod-portrait",
+    "source": "recu/site/leloma-recu/productions-leloma.png",
+    "role": "galerie",
+    "alt": "Tournage d'un portrait vidéo, invité éclairé par un anneau lumineux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ff122a865dc0acad",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 62%",
+    "sujet": {
+      "x": 28.7,
+      "y": 46.8,
+      "l": 71,
+      "h": 53.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-portrait-1024.webp",
+      "prod-portrait-1168.webp",
+      "prod-portrait-1600.webp"
+    ],
+    "poids": {
+      "prod-portrait-1024.webp": 68038,
+      "prod-portrait-1168.webp": 87910,
+      "prod-portrait-1600.webp": 140824
+    },
+    "media": "c.media({ nom: 'prod-portrait', alt: \"Tournage d'un portrait vidéo, invité éclairé par un anneau lumineux\", cadrage: '49% 62%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "prod-reportage": {
+    "nom": "prod-reportage",
+    "source": "recu/site/leloma-recu/productions-leloma-5.jpg",
+    "role": "galerie",
+    "alt": "Reportage sur un chantier en tunnel, équipe en gilets",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "42545c4384bdf9c9",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "68% 59%",
+    "sujet": {
+      "x": 45.7,
+      "y": 45.1,
+      "l": 44.8,
+      "h": 49.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-reportage-1024.webp",
+      "prod-reportage-1168.webp",
+      "prod-reportage-1600.webp"
+    ],
+    "poids": {
+      "prod-reportage-1024.webp": 145300,
+      "prod-reportage-1168.webp": 174510,
+      "prod-reportage-1600.webp": 256736
+    },
+    "media": "c.media({ nom: 'prod-reportage', alt: \"Reportage sur un chantier en tunnel, équipe en gilets\", cadrage: '68% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "prod-aftermovie": {
+    "nom": "prod-aftermovie",
+    "source": "recu/site/leloma-recu/productions-leloma-3.jpg",
+    "role": "galerie",
+    "alt": "Grue de tournage sur un événement en plein air",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bf80bb8b7cfa6c9f",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 31.8,
+      "y": 39.2,
+      "l": 57.3,
+      "h": 47.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 650,
+      "top": 0,
+      "width": 900,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600"
+    ],
+    "avertissements": [
+      "agrandie 1,3 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-aftermovie-1024.webp",
+      "prod-aftermovie-1168.webp"
+    ],
+    "poids": {
+      "prod-aftermovie-1024.webp": 155000,
+      "prod-aftermovie-1168.webp": 176748
+    },
+    "media": "c.media({ nom: 'prod-aftermovie', alt: \"Grue de tournage sur un événement en plein air\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "prod-captation": {
+    "nom": "prod-captation",
+    "source": "recu/site/leloma-recu/productions-leloma-4.jpg",
+    "role": "galerie",
+    "alt": "Régie de captation dans une salle de conférence",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "474cf954aebd1aac",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 26.8,
+      "y": 48,
+      "l": 46.8,
+      "h": 23.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 380,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-captation-1024.webp",
+      "prod-captation-1168.webp",
+      "prod-captation-1600.webp"
+    ],
+    "poids": {
+      "prod-captation-1024.webp": 101182,
+      "prod-captation-1168.webp": 115118,
+      "prod-captation-1600.webp": 157022
+    },
+    "media": "c.media({ nom: 'prod-captation', alt: \"Régie de captation dans une salle de conférence\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "prod-entreprise": {
+    "nom": "prod-entreprise",
+    "source": "recu/site/leloma-recu/productions-leloma-2.png",
+    "role": "galerie",
+    "alt": "Tournage d'un film d'entreprise dans un salon",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "90a29f63fc6b8025",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "68% 48%",
+    "sujet": {
+      "x": 57.9,
+      "y": 26.7,
+      "l": 41.9,
+      "h": 73.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "prod-entreprise-1024.webp",
+      "prod-entreprise-1168.webp",
+      "prod-entreprise-1600.webp"
+    ],
+    "poids": {
+      "prod-entreprise-1024.webp": 161014,
+      "prod-entreprise-1168.webp": 198574,
+      "prod-entreprise-1600.webp": 292620
+    },
+    "media": "c.media({ nom: 'prod-entreprise', alt: \"Tournage d'un film d'entreprise dans un salon\", cadrage: '68% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "atelier-fond-vert": {
+    "nom": "atelier-fond-vert",
+    "source": "recu/site/leloma-recu/fond-vert.jpg",
+    "role": "galerie",
+    "alt": "Atelier fond vert : une équipe filme devant le fond vert",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1ff09dfd61b82ff1",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "84% 50%",
+    "sujet": {
+      "x": 0.7,
+      "y": 38.5,
+      "l": 91,
+      "h": 51.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 43,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "atelier-fond-vert-1024.webp",
+      "atelier-fond-vert-1168.webp",
+      "atelier-fond-vert-1600.webp"
+    ],
+    "poids": {
+      "atelier-fond-vert-1024.webp": 78490,
+      "atelier-fond-vert-1168.webp": 93798,
+      "atelier-fond-vert-1600.webp": 130040
+    },
+    "media": "c.media({ nom: 'atelier-fond-vert', alt: \"Atelier fond vert : une équipe filme devant le fond vert\", cadrage: '84% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "atelier-histoire": {
+    "nom": "atelier-histoire",
+    "source": "recu/site/leloma-recu/histoire-image.png",
+    "role": "galerie",
+    "alt": "Projecteur de cinéma ancien et objets d'images d'autrefois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "27f62033d950dd4b",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 7.7,
+      "y": 0,
+      "l": 92.3,
+      "h": 97.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 480,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "atelier-histoire-1024.webp",
+      "atelier-histoire-1168.webp",
+      "atelier-histoire-1600.webp"
+    ],
+    "poids": {
+      "atelier-histoire-1024.webp": 159930,
+      "atelier-histoire-1168.webp": 191934,
+      "atelier-histoire-1600.webp": 277248
+    },
+    "media": "c.media({ nom: 'atelier-histoire', alt: \"Projecteur de cinéma ancien et objets d'images d'autrefois\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "atelier-plateau": {
+    "nom": "atelier-plateau",
+    "source": "recu/site/leloma-recu/plateau-tv.jpg",
+    "role": "galerie",
+    "alt": "Atelier plateau TV : les participants en régie et sur le plateau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ee1d632a3c3b6cf7",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 54%",
+    "sujet": {
+      "x": 29.5,
+      "y": 34.2,
+      "l": 58.5,
+      "h": 65.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 312,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "atelier-plateau-1024.webp",
+      "atelier-plateau-1168.webp",
+      "atelier-plateau-1600.webp"
+    ],
+    "poids": {
+      "atelier-plateau-1024.webp": 62778,
+      "atelier-plateau-1168.webp": 76808,
+      "atelier-plateau-1600.webp": 123194
+    },
+    "media": "c.media({ nom: 'atelier-plateau', alt: \"Atelier plateau TV : les participants en régie et sur le plateau\", cadrage: '53% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "ateliers-regie": {
+    "nom": "ateliers-regie",
+    "source": "recu/site/leloma-recu/ateliers.jpg",
+    "role": "ouverture",
+    "alt": "Des enfants découvrent la régie d'un plateau télé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5ef90ed645d67cad",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "46% 53%",
+    "sujet": {
+      "x": 2,
+      "y": 25.7,
+      "l": 73.7,
+      "h": 74.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "ateliers-regie-640.webp",
+      "ateliers-regie-1280.webp",
+      "ateliers-regie-1920.webp",
+      "ateliers-regie-mobile-640.webp"
+    ],
+    "poids": {
+      "ateliers-regie-640.webp": 40006,
+      "ateliers-regie-1280.webp": 108758,
+      "ateliers-regie-1920.webp": 184076,
+      "ateliers-regie-mobile-640.webp": 75746
+    },
+    "media": "c.media({ nom: 'ateliers-regie', alt: \"Des enfants découvrent la régie d'un plateau télé\", cadrage: '46% 53%', cadrageMobile: '50% 53%', sizes: '100vw', priorite: true })"
+  },
+  "ateliers-plateau": {
+    "nom": "ateliers-plateau",
+    "source": "recu/site/leloma-recu/ateliers-2.jpg",
+    "role": "galerie",
+    "alt": "Atelier sur le plateau : enfants autour du bureau de l'émission",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "540b916be098bd87",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 11.3,
+      "l": 100,
+      "h": 88.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 216,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ateliers-plateau-1024.webp",
+      "ateliers-plateau-1168.webp",
+      "ateliers-plateau-1600.webp"
+    ],
+    "poids": {
+      "ateliers-plateau-1024.webp": 60098,
+      "ateliers-plateau-1168.webp": 71664,
+      "ateliers-plateau-1600.webp": 107152
+    },
+    "media": "c.media({ nom: 'ateliers-plateau', alt: \"Atelier sur le plateau : enfants autour du bureau de l'émission\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "facade": {
+    "nom": "facade",
+    "source": "recu/site/leloma-recu/propos-leloma.jpg",
+    "role": "ouverture",
+    "alt": "La façade du LOMA, 9 rue René Cassin à Massy",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8aa0c03fee99e70d",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "60% 60%",
+    "sujet": {
+      "x": 16.2,
+      "y": 34.1,
+      "l": 83.8,
+      "h": 57.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "facade-640.webp",
+      "facade-1280.webp",
+      "facade-1920.webp",
+      "facade-mobile-640.webp",
+      "facade-mobile-1080.webp"
+    ],
+    "poids": {
+      "facade-640.webp": 59512,
+      "facade-1280.webp": 197692,
+      "facade-1920.webp": 261094,
+      "facade-mobile-640.webp": 85188,
+      "facade-mobile-1080.webp": 199280
+    },
+    "media": "c.media({ nom: 'facade', alt: \"La façade du LOMA, 9 rue René Cassin à Massy\", cadrage: '60% 60%', cadrageMobile: '50% 60%', sizes: '100vw', priorite: true })"
+  },
+  "studio-135-grid": {
+    "nom": "studio-135-grid",
+    "source": "recu/site/leloma-recu/studios-leloma-5.jpg",
+    "role": "galerie",
+    "alt": "Le grid du LOMA135 et ses projecteurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0d231e6c200615f3",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 41%",
+    "sujet": {
+      "x": 15.2,
+      "y": 11.2,
+      "l": 34.2,
+      "h": 40.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-135-grid-1024.webp",
+      "studio-135-grid-1168.webp",
+      "studio-135-grid-1600.webp"
+    ],
+    "poids": {
+      "studio-135-grid-1024.webp": 51978,
+      "studio-135-grid-1168.webp": 61614,
+      "studio-135-grid-1600.webp": 87810
+    },
+    "media": "c.media({ nom: 'studio-135-grid', alt: \"Le grid du LOMA135 et ses projecteurs\", cadrage: '41% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "studio-135-plateau": {
+    "nom": "studio-135-plateau",
+    "source": "recu/site/leloma-recu/studios-leloma-6.jpg",
+    "role": "galerie",
+    "alt": "Tournage d'une émission sur le plateau blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4071425cd7c1dd5a",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 33%",
+    "sujet": {
+      "x": 26.5,
+      "y": 22.1,
+      "l": 44.1,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-135-plateau-1024.webp",
+      "studio-135-plateau-1168.webp",
+      "studio-135-plateau-1600.webp"
+    ],
+    "poids": {
+      "studio-135-plateau-1024.webp": 27750,
+      "studio-135-plateau-1168.webp": 33002,
+      "studio-135-plateau-1600.webp": 49104
+    },
+    "media": "c.media({ nom: 'studio-135-plateau', alt: \"Tournage d'une émission sur le plateau blanc\", cadrage: '45% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "concert-scene": {
+    "nom": "concert-scene",
+    "source": "recu/site/leloma-recu/studios-leloma-3.jpg",
+    "role": "galerie",
+    "alt": "Scène de concert éclairée en rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "944606dbb70a19de",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 30.8,
+      "y": 4.6,
+      "l": 31.1,
+      "h": 64.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 53,
+      "top": 0,
+      "width": 1694,
+      "height": 1129,
+      "source": [
+        2000,
+        1129
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "concert-scene-1024.webp",
+      "concert-scene-1168.webp",
+      "concert-scene-1600.webp"
+    ],
+    "poids": {
+      "concert-scene-1024.webp": 37856,
+      "concert-scene-1168.webp": 44858,
+      "concert-scene-1600.webp": 65848
+    },
+    "media": "c.media({ nom: 'concert-scene', alt: \"Scène de concert éclairée en rouge\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "concert-contrebasse": {
+    "nom": "concert-contrebasse",
+    "source": "recu/site/leloma-recu/loma58-5.jpg",
+    "role": "galerie",
+    "alt": "Concert intimiste filmé, contrebasse et public",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "03b3b88588aaa381",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 40.7,
+      "y": 27.9,
+      "l": 19.2,
+      "h": 20.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 135,
+      "top": 0,
+      "width": 1691,
+      "height": 1127,
+      "source": [
+        2000,
+        1127
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "concert-contrebasse-1024.webp",
+      "concert-contrebasse-1168.webp",
+      "concert-contrebasse-1600.webp"
+    ],
+    "poids": {
+      "concert-contrebasse-1024.webp": 42668,
+      "concert-contrebasse-1168.webp": 49524,
+      "concert-contrebasse-1600.webp": 71538
+    },
+    "media": "c.media({ nom: 'concert-contrebasse', alt: \"Concert intimiste filmé, contrebasse et public\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "studio-58-salon": {
+    "nom": "studio-58-salon",
+    "source": "recu/site/leloma-recu/loma58.jpg",
+    "role": "galerie",
+    "alt": "Décor salon dans le LOMA58, projecteurs et caméras",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5e5948540cd177f7",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 42%",
+    "sujet": {
+      "x": 44.1,
+      "y": 26.4,
+      "l": 25,
+      "h": 28.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-58-salon-1024.webp",
+      "studio-58-salon-1168.webp",
+      "studio-58-salon-1600.webp"
+    ],
+    "poids": {
+      "studio-58-salon-1024.webp": 51424,
+      "studio-58-salon-1168.webp": 63066,
+      "studio-58-salon-1600.webp": 101914
+    },
+    "media": "c.media({ nom: 'studio-58-salon', alt: \"Décor salon dans le LOMA58, projecteurs et caméras\", cadrage: '57% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "region-idf": {
+    "nom": "region-idf",
+    "source": "recu/site/leloma-recu/logo-sombre.png",
+    "role": "logo-client",
+    "alt": "Région Île-de-France",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "87e7e7ad1fb6116a",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 10.4,
+      "y": 28,
+      "l": 63.3,
+      "h": 50.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1678,
+      "height": 613,
+      "source": [
+        1678,
+        613
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,14 fois (source de 1678 px après recadrage)"
+    ],
+    "fichiers": [
+      "region-idf-640.webp",
+      "region-idf-1280.webp",
+      "region-idf-1920.webp"
+    ],
+    "poids": {
+      "region-idf-640.webp": 22612,
+      "region-idf-1280.webp": 49420,
+      "region-idf-1920.webp": 59218
+    },
+    "media": "c.media({ nom: 'region-idf', alt: \"Région Île-de-France\", cadrage: '42% 50%', sizes: '100vw' })"
+  },
+  "logo-le-loma": {
+    "nom": "logo-le-loma",
+    "source": "recu/logo-le-loma.png",
+    "role": "logo",
+    "alt": "Le LOMA",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "f148b361b68bc797",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-le-loma-240.webp",
+      "logo-le-loma-480.webp"
+    ],
+    "poids": {
+      "logo-le-loma-240.webp": 3320,
+      "logo-le-loma-480.webp": 6514
+    },
+    "media": "c.media({ nom: 'logo-le-loma', alt: \"Le LOMA\", sizes: '240px' })"
+  }
+}

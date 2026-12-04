@@ -1,0 +1,74 @@
+{
+  "dossier": "/home/claude/leloma-maquette/recu/net",
+  "date": "2026-12-04T12:39:26.509Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "studio-photo-net.jpg",
+      "nom": "studio-photo-net",
+      "drapeau": null,
+      "largeur": 1660,
+      "hauteur": 1245,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 301098,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.2,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        57
+      ],
+      "cadrage_css": "52% 57%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 16.9,
+        "bruit": 0.35,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b0f070746060f0a0",
+      "drapeaux": []
+    }
+  ]
+}

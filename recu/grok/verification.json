@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04T11:57:29.556Z",
+  "plan": "/home/claude/leloma-maquette/plan-images.json",
+  "attendus": 5,
+  "recus": 5,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "ouverture-camera-portrait.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A professional broadcast studio camera on a pedestal, seen in three-quarter view, a small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "kit-eclairage.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A row of black tungsten fresnel film spotlights and a few soft boxes hanging from a black aluminium lighting truss, warm beams cutting through light haze, dark empty background, seen from below at an angle, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "espaces-bureau-portrait.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A quiet shared work table in warm low morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing on it, large industrial steel-framed window behind, plants out of focus, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "ouverture-camera",
+      "attendu": "ouverture-camera.jpg",
+      "fichier": "ouverture-camera.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "ouverture-camera",
+      "mobile": true,
+      "attendu": "ouverture-camera-portrait.jpg",
+      "fichier": "ouverture-camera-portrait.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A professional broadcast studio camera on a pedestal, seen in three-quarter view, a small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "kit-eclairage",
+      "attendu": "kit-eclairage.jpg",
+      "fichier": "kit-eclairage.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A row of black tungsten fresnel film spotlights and a few soft boxes hanging from a black aluminium lighting truss, warm beams cutting through light haze, dark empty background, seen from below at an angle, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "espaces-bureau",
+      "attendu": "espaces-bureau.jpg",
+      "fichier": "espaces-bureau.jpg",
+      "priorite": "indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "espaces-bureau",
+      "mobile": true,
+      "attendu": "espaces-bureau-portrait.jpg",
+      "fichier": "espaces-bureau-portrait.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A quiet shared work table in warm low morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing on it, large industrial steel-framed window behind, plants out of focus, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

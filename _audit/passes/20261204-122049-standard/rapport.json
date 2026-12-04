@@ -1,0 +1,2150 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > svg.plan.regie-plan > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > svg.plan.regie-plan > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > svg.plan.regie-plan > text.plan-petit:nth-of-type(5)",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > svg.plan.regie-plan > text.plan-petit:nth-of-type(6)",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.conducteur-grille > ol.conducteur-liste > li.conducteur-tete-lecture:nth-of-type(1) > span « À l'antenne »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#productions > div.conteneur:nth-of-type(2) > div.piste > button.piste-clip:nth-of-type(3) « Aftermovies »",
+      "lieux": [
+        "768×1024 normal",
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.acces-grille > div > p.acces-actions:nth-of-type(2) > a.bouton:nth-of-type(1) « 06 67 00 39 06 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(4) « Appelez quand même avant de passer : »",
+      "lieux": [
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.acces-grille > div > p.acces-actions:nth-of-type(2) > a.bouton.bouton--contour:nth-of-type(2) « Écrire au LOMA »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(5) « on ne sait jamais. »",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.26:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.conducteur-grille > ol.conducteur-liste > li.conducteur-tete-lecture:nth-of-type(1) > span « À l'antenne »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.26:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "article.carte-espace.carte-espace--cowork:nth-of-type(1) > div.levier-tarifs > div.levier-choix > button:nth-of-type(1) « 1 jour »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.34:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#education > div.conteneur > div.education-tete:nth-of-type(1) > p.onair « ON AIR »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.regie-pupitre:nth-of-type(3) > div.regie-sources:nth-of-type(1) > button.regie-source.antenne:nth-of-type(1) > span.regie-source-nom « CAM 1 · LOMA135 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.regie-pupitre:nth-of-type(3) > div.regie-sources:nth-of-type(1) > button.regie-source:nth-of-type(2) > span.regie-source-nom « CAM 2 · LOMA58 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.regie-pupitre:nth-of-type(3) > div.regie-sources:nth-of-type(1) > button.regie-source:nth-of-type(3) > span.regie-source-nom « CAM 3 · Studio photo »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.acces-grille > div > div.prompteur > div.prompteur-fenetre « Accès de plain-pied depuis la rue, camion jusqu'à  »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(4) « Appelez quand même avant de passer : »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.acces-grille > div > p.acces-actions:nth-of-type(2) > a.bouton:nth-of-type(1) « 06 67 00 39 06 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(5) « on ne sait jamais. »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.28:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article.carte-espace.carte-espace--cowork:nth-of-type(1) > div.levier-tarifs > div.levier-choix > button:nth-of-type(1) « 1 jour »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "studio-photo (3/5, faible, 42 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.regie-pgm:nth-of-type(1) > figure.media.regie-image:nth-of-type(3) > picture > img « Programme : Studio photo »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#productions > div.conteneur:nth-of-type(2) > div.piste > button.piste-clip:nth-of-type(2) « Reportages »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#productions > div.conteneur:nth-of-type(2) > div.piste > button.piste-clip.actif:nth-of-type(4) « Captations »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#productions > div.conteneur:nth-of-type(2) > div.piste > button.piste-clip:nth-of-type(5) « Films d'entreprise »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.acces-grille > div > div.prompteur > div.prompteur-fenetre « Accès de plain-pied depuis la rue, camion jusqu'à  »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(3) « parking sur place. »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.acces-grille > div > p.acces-actions:nth-of-type(2) > a.bouton.bouton--contour:nth-of-type(2) « Écrire au LOMA »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.prompteur > div.prompteur-fenetre > div.prompteur-texte > p:nth-of-type(4) « Appelez quand même avant de passer : »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".onair",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-cam:nth-of-type(1) « CAM 2 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-cam:nth-of-type(1) « CAM 1 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-cam:nth-of-type(1) « CAM 3 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-cam:nth-of-type(1) « CAM 1 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) > strong « 425 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) > strong « 850 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) « 425 € HT la journée de 10 h, studio nu, en semaine »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) > strong « 850 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) > strong « 60 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) > strong « 850 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) « 60 € HT l'heure, 3 h minimum, studio nu, en semain »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) > strong « 850 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) > strong « 425 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) « 850 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) « 425 € HT la journée de 10 h, studio nu, en semaine »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) « 850 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) > strong « 60 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) « 850 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) « 60 € HT l'heure, 3 h minimum, studio nu, en semain »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-prix:nth-of-type(3) « 850 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le LOMA58 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le LOMA135 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le Studio photo »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le LOMA135 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-cam:nth-of-type(1) « CAM 3 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-cam:nth-of-type(1) « CAM 2 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) > strong « 60 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) > strong « 425 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) « 60 € HT l'heure, 3 h minimum, studio nu, en semain »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) > strong « 425 € HT »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) > strong « 60 € HT »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) « 425 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-prix:nth-of-type(3) « 60 € HT l'heure, 3 h minimum, studio nu, en semain »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-grille > div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-prix:nth-of-type(3) « 425 € HT la journée de 10 h, studio nu, en semaine »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le Studio photo »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-actions:nth-of-type(4) > a.bouton:nth-of-type(1) « Demander un devis pour le LOMA58 »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "studio-photo (3/5, faible, 43 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.regie-pgm:nth-of-type(1) > figure.media.regie-image:nth-of-type(3) > picture > img « Programme : Studio photo »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.28:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "article.carte-espace.carte-espace--cowork:nth-of-type(1) > div.levier-tarifs > div.levier-choix > button:nth-of-type(3) « 1 mois »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "studio-photo (3/5, faible, 46 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "div.regie-pgm:nth-of-type(1) > figure.media.regie-image:nth-of-type(3) > picture > img « Programme : Studio photo »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > svg.plan.regie-plan > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > svg.plan.regie-plan > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > svg.plan.regie-plan > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(3) > svg.plan.regie-plan > text.plan-petit:nth-of-type(3)",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec h3#regie-loma58 « LOMA58 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "h3#regie-loma135 « LOMA135 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec h3#regie-studio-photo « STUDIO PHOTO »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "h3#regie-loma135 « LOMA135 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.regie-fiches:nth-of-type(2) > article.regie-fiche:nth-of-type(2) > p.regie-actions:nth-of-type(4) > a.lien-fleche:nth-of-type(2) « Voir la fiche du studio »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.regie-fiches:nth-of-type(2) > article.regie-fiche.actif:nth-of-type(1) > p.regie-actions:nth-of-type(4) > a.lien-fleche:nth-of-type(2) « Voir la fiche du studio »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec h3#regie-studio-photo « STUDIO PHOTO »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "h3#regie-loma58 « LOMA58 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#productions > div.conteneur:nth-of-type(2) > div.piste > button.piste-clip:nth-of-type(4) « Captations »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.01:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansWebgl",
+      "selecteur": "article.carte-espace.carte-espace--cowork:nth-of-type(1) > div.levier-tarifs > div.levier-choix > button:nth-of-type(1) « 1 jour »",
+      "lieux": [
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte:nth-of-type(2) > p:nth-of-type(2) > a.bouton « Revenir à l'accueil »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.34:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/education-a-l-image",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.ouverture-education-tete > p.onair.onair--grand « ON AIR »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.28:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > div.levier-tarifs.levier-tarifs--grand > div.levier-choix > button:nth-of-type(1) « 1 jour »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.28:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > div.levier-tarifs.levier-tarifs--grand > div.levier-choix > button:nth-of-type(3) « 1 mois »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.ouverture-espaces-contenu > p.prix-geant > span.prix-geant-unite:nth-of-type(2) « HT la journée de coworking »",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouverture-espaces-contenu > p.prix-geant > span.prix-geant-chiffre:nth-of-type(1) « 17 € »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(5)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(6)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-petit:nth-of-type(3)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan > div.fiche-plan-svg > svg.plan > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan > div.fiche-plan-svg > svg.plan > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan > div.fiche-plan-svg > svg.plan > text.plan-petit:nth-of-type(5)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan > div.fiche-plan-svg > svg.plan > text.plan-petit:nth-of-type(6)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.0 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan > div.fiche-plan-svg > svg.plan > text.plan-petit:nth-of-type(3)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#tournages « CE QUI S'Y TOURNE Concerts, émissions, interviews, »",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#tournages > div.pellicule:nth-of-type(2) > figure.pellicule-image:nth-of-type(3) > figcaption « Concert intimiste filmé devant public »",
+      "lieux": [
+        "768×1024 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#tournages « CE QUI S'Y TOURNE Concerts, émissions, interviews, »",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tournages > div.pellicule:nth-of-type(2) > figure.pellicule-image:nth-of-type(2) > figcaption « Tournage d'une émission sur le grand plateau blanc »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.16:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.16:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.15:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-legende:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.25:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-legende:nth-of-type(4)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.68:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(5)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "4.42:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(6)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.09:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.78:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.31:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-legende:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.37:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-legende:nth-of-type(4)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.42:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.18:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-legende:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.88:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-petit:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.77:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.90:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.00:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-legende:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.00:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-legende:nth-of-type(4)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.38:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(5)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.74:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(1) > svg.plan.calque-svg > text.plan-petit:nth-of-type(6)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.64:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.54:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-cote:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.07:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-legende:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.00:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(2) > svg.plan.calque-svg > text.plan-legende:nth-of-type(4)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.69:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-cote:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.08:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-legende:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.78:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans > a.calque-plan:nth-of-type(3) > svg.plan.calque-svg > text.plan-petit:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 327 px — largeurs : 320 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "balayage 320–1920",
+      "mode": "normal",
+      "lieux": [
+        "balayage 320–1920 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "ses effets (trace) ne bougent pas, ou sont cachés à cette taille",
+      "etape": "mouvement",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.ouverture-studios.ecran",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouverture-viseur:nth-of-type(2) > figure.media.ouverture-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.regie-cadre > div.regie-grille > div.regie-pgm:nth-of-type(1) > p.regie-etiquette « PGM · Programme »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "studio-135 (3/5, 43 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.regie-pgm:nth-of-type(1) > figure.media.regie-image:nth-of-type(1) > picture > img « Programme : LOMA135 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "studio-135 (3/5, 46 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "div.regie-pgm:nth-of-type(1) > figure.media.regie-image:nth-of-type(1) > picture > img « Programme : LOMA135 »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte:nth-of-type(2) > p.hero-info:nth-of-type(3) « 06 67 00 39 06 »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#devis « VOTRE DEMANDE DE DEVIS Trois étapes, deux minutes. »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#acces « ACCÈS 9 RUE RENÉ CASSIN, 91300 MASSY Accès de plai »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "aside.recap > dl.recap-liste > div:nth-of-type(1) > dt « VOTRE PROJET »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "aside.recap > dl.recap-liste > div:nth-of-type(2) > dt « DATE SOUHAITÉE »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "aside.recap > dl.recap-liste > div:nth-of-type(4) > dt « NOMBRE DE PERSONNES »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/education-a-l-image",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#principe « FORMER DES SPECTATEURS CRITIQUES, ET DES CRÉATEURS »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/education-a-l-image",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#organiser « UN GROUPE, UNE CLASSE, UNE ÉQUIPE ? Dites-nous qui »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#services « COMPRIS DANS CHAQUE ESPACE Cuisine Sanitaires Café »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#reserver « UNE TABLE, UN BUREAU OU UNE SALLE ? Dites-nous pou »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/espaces-de-travail",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouverture-espaces-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#inclus « INCLUS DANS TOUS LES STUDIOS Plateaux insonorisés  »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#reserver « UNE DATE EN TÊTE ? Dites-nous le studio, le jour e »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#kit > figure.media.kit-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#loma135 > div.conteneur.fiche-grille > div.fiche-texte:nth-of-type(2) > p.fiche-unite:nth-of-type(3) « la journée de 10 h, studio nu. Kit d'éclairage : 2 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#loma58 > div.conteneur.fiche-grille > div.fiche-texte:nth-of-type(2) > p.fiche-unite:nth-of-type(3) « la journée de 10 h, studio nu. Kit d'éclairage : 1 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#studio-photo > div.conteneur.fiche-grille > div.fiche-texte:nth-of-type(2) > p.fiche-unite:nth-of-type(3) « l'heure, 3 h minimum, studio nu. Kit d'éclairage : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.2 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (9.0 %), voir comparaisons/rechargement-espaces-de-travail-*.png",
+      "etape": "parcours",
+      "page": "/espaces-de-travail",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (5.3 %), voir comparaisons/rechargement-studios-*.png",
+      "etape": "parcours",
+      "page": "/studios",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.calque-plans",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/studios",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.fiche-plan-svg",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "bords de l’écran / 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 66,
+    "balayage": 5,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 4,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 17,
+    "souris immobile": 4,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 8 étape(s) notée(s), 38 min de travail pour 95 min de budget, 10 min d’attente de l’utilisateur.",
+    "Audit standard : étapes lourdes sur /, /contact, /education-a-l-image, /espaces-de-travail, /studios.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2687 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2463 ms depuis le premier octet",
+    "film de l'ouverture /contact 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /education-a-l-image (1366×768) : 2508 ms depuis le premier octet",
+    "Ouverture /espaces-de-travail (1366×768) : 2491 ms depuis le premier octet",
+    "Ouverture /studios (1366×768) : 2544 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2683 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2481 ms depuis le premier octet",
+    "Ouverture /education-a-l-image (390×844) : 2512 ms depuis le premier octet",
+    "Ouverture /espaces-de-travail (390×844) : 2470 ms depuis le premier octet",
+    "film de l'ouverture /espaces-de-travail 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /studios (390×844) : 2494 ms depuis le premier octet",
+    "Bords de l’écran : 360 images d’intro, 25 de voile et 104 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /contact : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /education-a-l-image : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /espaces-de-travail : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /studios : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 490, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 182, tâche la plus longue 0 ms",
+    "Fluidité /education-a-l-image 1366×768 (molette) : 0 % d'images lentes sur 221, tâche la plus longue 0 ms",
+    "Fluidité /espaces-de-travail 1366×768 (molette) : 0 % d'images lentes sur 235, tâche la plus longue 0 ms",
+    "Fluidité /studios 1366×768 (molette) : 0 % d'images lentes sur 332, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1414, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1345, tâche la plus longue 0 ms",
+    "Fluidité /education-a-l-image 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Fluidité /espaces-de-travail 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Fluidité /studios 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 8 section(s) sur 8 bougent au défilement",
+    "mouvement /contact 1366×768 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /education-a-l-image 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /espaces-de-travail 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /studios 1366×768 : 7 section(s) sur 8 bougent au défilement",
+    "mouvement / 390×844 : 8 section(s) sur 8 bougent au défilement",
+    "mouvement /contact 390×844 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /education-a-l-image 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /espaces-de-travail 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /studios 390×844 : 7 section(s) sur 8 bougent au défilement",
+    "Vitesse / : 0.58 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.35 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /education-a-l-image : 0.56 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /espaces-de-travail : 0.41 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /studios : 0.60 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

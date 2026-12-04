@@ -1,0 +1,79 @@
+{
+  "client": "Le LOMA",
+  "activite": "média",
+  "direction": "La régie",
+  "date": "2026-12-04T11:54:51.340Z",
+  "images": [
+    {
+      "nom": "ouverture-camera",
+      "fichier": "ouverture-camera.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre à droite du titre (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A professional broadcast studio camera on a pedestal, seen in three-quarter view, a small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze, no people. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-camera",
+      "fichier": "ouverture-camera-portrait.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre à droite du titre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A professional broadcast studio camera on a pedestal, seen in three-quarter view, a small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "kit-eclairage",
+      "fichier": "kit-eclairage.jpg",
+      "page": "studios",
+      "emplacement": "Fond de la section Kit d'éclairage (page Studios)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A row of black tungsten fresnel film spotlights and a few soft boxes hanging from a black aluminium lighting truss, warm beams cutting through light haze, dark empty background, seen from below at an angle, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "espaces-bureau",
+      "fichier": "espaces-bureau.jpg",
+      "page": "espaces-de-travail",
+      "emplacement": "Ouverture de la page Espaces de travail (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "A quiet shared work table in warm low morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing on it, large industrial steel-framed window behind, plants out of focus, no people. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "espaces-bureau",
+      "fichier": "espaces-bureau-portrait.jpg",
+      "page": "espaces-de-travail",
+      "emplacement": "Ouverture de la page Espaces de travail (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "A quiet shared work table in warm low morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing on it, large industrial steel-framed window behind, plants out of focus, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, energetic yet calm mood, palette of deep charcoal black, warm tungsten amber, one touch of signal red, low-key studio lighting with warm tungsten spots and soft cool rim light, tactile black metal, matte rubber, brushed aluminium, concrete floor, set in a small independent film and television studio in a converted warehouse on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

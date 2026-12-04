@@ -1,0 +1,271 @@
+[
+ {
+  "source": "recu/grok/ouverture-camera.jpg",
+  "source_mobile": "recu/grok/ouverture-camera-portrait.jpg",
+  "nom": "grok/ouverture-camera",
+  "role": "ouverture",
+  "alt": "Caméra de plateau dans un studio plongé dans le noir, voyant rouge allumé",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "accueil",
+  "emplacement": "Ouverture de l'accueil, plein cadre à droite du titre",
+  "priorite": "indispensable",
+  "scene": "a professional broadcast studio camera on a pedestal, seen in three-quarter view, small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze",
+  "beaute": 5,
+  "consigne_scene": "A professional broadcast studio camera on a pedestal, seen in three-quarter view, a small red tally light glowing on top of it, black viewfinder hood, coiled cables on a dark concrete floor, out-of-focus tungsten fresnel spotlights and a black lighting truss far behind, warm amber and cool blue light haze, no people."
+ },
+ {
+  "source": "recu/grok/kit-eclairage.jpg",
+  "nom": "grok/kit-eclairage",
+  "role": "section-fond",
+  "alt": "Projecteurs de cinéma accrochés à une structure, faisceaux dans la brume",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "studios",
+  "emplacement": "Fond de la section Kit d'éclairage (page Studios)",
+  "priorite": "indispensable",
+  "scene": "a row of black tungsten fresnel film spotlights and a few soft boxes hanging from a black aluminium lighting truss, warm beams cutting through light haze, dark empty background, seen from below at an angle",
+  "beaute": 4,
+  "consigne_scene": "A row of black tungsten fresnel film spotlights and a few soft boxes hanging from a black aluminium lighting truss, warm beams cutting through light haze, dark empty background, seen from below at an angle, no people."
+ },
+ {
+  "source": "recu/grok/espaces-bureau.jpg",
+  "source_mobile": "recu/grok/espaces-bureau-portrait.jpg",
+  "nom": "grok/espaces-bureau",
+  "role": "ouverture",
+  "alt": "Table de travail au matin : ordinateur portable, carnet, café et casque audio",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "espaces-de-travail",
+  "emplacement": "Ouverture de la page Espaces de travail",
+  "priorite": "indispensable",
+  "scene": "a quiet shared work table in soft morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing, large industrial steel-framed window behind, plants out of focus",
+  "beaute": 4,
+  "consigne_scene": "A quiet shared work table in warm low morning light: an open laptop seen from behind with its screen out of view, a closed notebook, a cup of coffee, studio headphones and a blank wooden film clapperboard with no writing on it, large industrial steel-framed window behind, plants out of focus, no people."
+ },
+ {
+  "source": "recu/site/leloma-recu/studios-leloma-4.jpg",
+  "nom": "studio-135",
+  "role": "galerie",
+  "alt": "Le LOMA135 : grand plateau sous sa structure lumière, fond vert au fond",
+  "beaute": 3,
+  "cadrage": [
+   58,
+   55
+  ],
+  "ratio": "16:9"
+ },
+ {
+  "source": "recu/site/leloma-recu/loma58-4.jpg",
+  "nom": "studio-58",
+  "role": "galerie",
+  "alt": "Le LOMA58 éclairé en bleu, plateau d'émission avec son bureau blanc",
+  "beaute": 3,
+  "ratio": "16:9"
+ },
+ {
+  "source": "recu/net/studio-photo-net.jpg",
+  "nom": "studio-photo",
+  "role": "galerie",
+  "alt": "Le studio photo : fond blanc en cyclo, rouleaux de fonds de couleur",
+  "beaute": 3,
+  "cadrage": [
+   40,
+   45
+  ],
+  "ratio": "16:9"
+ },
+ {
+  "source": "recu/site/leloma-recu/studios-leloma-2.jpg",
+  "nom": "regie-concert",
+  "role": "galerie",
+  "alt": "Régie d'une captation de concert : écrans de contrôle et mélangeur",
+  "beaute": 3,
+  "cadrage": [
+   35,
+   60
+  ],
+  "ratio": "16:9"
+ },
+ {
+  "source": "recu/site/leloma-recu/espaces-travail-leloma-2.jpg",
+  "nom": "coworking-salon",
+  "role": "carte-service",
+  "alt": "Coin salon et grandes tables de l'espace de coworking",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/leloma-recu/coworking-reservation-obligatoire-merci.jpg",
+  "nom": "coworking",
+  "role": "carte-service",
+  "alt": "Espace de coworking du LOMA",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/leloma-recu/bureaux.jpg",
+  "nom": "bureaux",
+  "role": "carte-service",
+  "alt": "Un bureau fermé du LOMA, cloisons vitrées",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/leloma-recu/salle-reunion.jpg",
+  "nom": "salle-reunion",
+  "role": "carte-service",
+  "alt": "Salle de réunion du LOMA, tables et chaises de couleur",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/leloma-recu/productions-leloma.png",
+  "nom": "prod-portrait",
+  "role": "galerie",
+  "alt": "Tournage d'un portrait vidéo, invité éclairé par un anneau lumineux",
+  "beaute": 4,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/productions-leloma-5.jpg",
+  "nom": "prod-reportage",
+  "role": "galerie",
+  "alt": "Reportage sur un chantier en tunnel, équipe en gilets",
+  "beaute": 3,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/productions-leloma-3.jpg",
+  "nom": "prod-aftermovie",
+  "role": "galerie",
+  "alt": "Grue de tournage sur un événement en plein air",
+  "beaute": 3,
+  "ratio": "4:5",
+  "cadrage": [
+   55,
+   50
+  ]
+ },
+ {
+  "source": "recu/site/leloma-recu/productions-leloma-4.jpg",
+  "nom": "prod-captation",
+  "role": "galerie",
+  "alt": "Régie de captation dans une salle de conférence",
+  "beaute": 3,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/productions-leloma-2.png",
+  "nom": "prod-entreprise",
+  "role": "galerie",
+  "alt": "Tournage d'un film d'entreprise dans un salon",
+  "beaute": 3,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/fond-vert.jpg",
+  "nom": "atelier-fond-vert",
+  "role": "galerie",
+  "alt": "Atelier fond vert : une équipe filme devant le fond vert",
+  "beaute": 3,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/histoire-image.png",
+  "nom": "atelier-histoire",
+  "role": "galerie",
+  "alt": "Projecteur de cinéma ancien et objets d'images d'autrefois",
+  "beaute": 3,
+  "ratio": "4:5"
+ },
+ {
+  "source": "recu/site/leloma-recu/plateau-tv.jpg",
+  "nom": "atelier-plateau",
+  "role": "galerie",
+  "alt": "Atelier plateau TV : les participants en régie et sur le plateau",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/ateliers.jpg",
+  "nom": "ateliers-regie",
+  "role": "ouverture",
+  "alt": "Des enfants découvrent la régie d'un plateau télé",
+  "beaute": 4,
+  "mobile": true,
+  "zone_texte": "haut",
+  "page": "education-a-l-image"
+ },
+ {
+  "source": "recu/site/leloma-recu/ateliers-2.jpg",
+  "nom": "ateliers-plateau",
+  "role": "galerie",
+  "alt": "Atelier sur le plateau : enfants autour du bureau de l'émission",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/propos-leloma.jpg",
+  "nom": "facade",
+  "role": "ouverture",
+  "alt": "La façade du LOMA, 9 rue René Cassin à Massy",
+  "beaute": 4,
+  "mobile": true,
+  "zone_texte": "bas",
+  "page": "contact",
+  "cadrage": [
+   60,
+   60
+  ]
+ },
+ {
+  "source": "recu/site/leloma-recu/studios-leloma-5.jpg",
+  "nom": "studio-135-grid",
+  "role": "galerie",
+  "alt": "Le grid du LOMA135 et ses projecteurs",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/studios-leloma-6.jpg",
+  "nom": "studio-135-plateau",
+  "role": "galerie",
+  "alt": "Tournage d'une émission sur le plateau blanc",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/studios-leloma-3.jpg",
+  "nom": "concert-scene",
+  "role": "galerie",
+  "alt": "Scène de concert éclairée en rouge",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/loma58-5.jpg",
+  "nom": "concert-contrebasse",
+  "role": "galerie",
+  "alt": "Concert intimiste filmé, contrebasse et public",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/loma58.jpg",
+  "nom": "studio-58-salon",
+  "role": "galerie",
+  "alt": "Décor salon dans le LOMA58, projecteurs et caméras",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/site/leloma-recu/logo-sombre.png",
+  "nom": "region-idf",
+  "role": "logo-client",
+  "alt": "Région Île-de-France",
+  "beaute": 3
+ },
+ {
+  "source": "recu/logo-le-loma.png",
+  "nom": "logo-le-loma",
+  "role": "logo",
+  "alt": "Le LOMA"
+ }
+]

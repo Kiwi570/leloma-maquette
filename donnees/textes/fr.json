@@ -1,0 +1,312 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés.",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Audiovisuel, artistique et culturel",
+    "signature": "Tiers-lieu audiovisuel, artistique et culturel à Massy.",
+    "soutien": "Avec le soutien de la Région Île-de-France",
+    "regionAlt": "Logo de la Région Île-de-France",
+    "venir": "Venir au LOMA",
+    "suivre": "Suivre le LOMA",
+    "devisPour": "Demander un devis pour le {nom}",
+    "semaine": "En semaine",
+    "weekend": "Le week-end",
+    "kit": "Kit d'éclairage",
+    "associations": "Associations et particuliers : contactez-nous directement pour vos conditions.",
+    "kitPrix": "Kit d'éclairage : {prix} par jour."
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Le LOMA : studios, coworking et ateliers audiovisuels à Massy",
+      "description": "Tiers-lieu audiovisuel à Massy : trois studios de tournage, coworking, bureaux, salle de réunion, productions vidéo et ateliers d'éducation à l'image.",
+      "nav": "Accueil",
+      "partageAlt": "Le LOMA, terrain de jeu audiovisuel à Massy : une caméra de plateau dans le noir",
+      "accroche": "Le terrain de jeu audiovisuel de Massy"
+    },
+    "studios": {
+      "titre": "Studios de tournage et studio photo à Massy : Le LOMA",
+      "description": "LOMA135 (135 m², 5 m de haut), LOMA58 et studio photo : plans, mesures, tarifs et kits d'éclairage des trois plateaux du LOMA à Massy.",
+      "nav": "Studios",
+      "partageAlt": "Les trois studios du LOMA, plans et tarifs",
+      "accroche": "Trois plateaux, une adresse"
+    },
+    "espaces-de-travail": {
+      "titre": "Coworking, bureaux et salle de réunion à Massy : Le LOMA",
+      "description": "Coworking dès 17 € HT la journée, bureaux de 10 à 27 m² dès 300 € HT par mois, salle de réunion pour 30 personnes, au milieu des studios du LOMA.",
+      "nav": "Espaces de travail",
+      "partageAlt": "Les espaces de travail du LOMA à Massy",
+      "accroche": "Travailler au milieu des plateaux"
+    },
+    "education-a-l-image": {
+      "titre": "Ateliers d'éducation à l'image à Massy : Le LOMA",
+      "description": "Fond vert, histoire de l'image, plateau TV : des ateliers ludiques pour enfants et adultes, pour comprendre les images et passer de l'autre côté de l'écran.",
+      "nav": "Éducation à l'image",
+      "partageAlt": "Les ateliers d'éducation à l'image du LOMA",
+      "accroche": "De l'autre côté de l'écran"
+    },
+    "contact": {
+      "titre": "Contact et devis : Le LOMA, 9 rue René Cassin à Massy",
+      "description": "Demandez un devis pour un studio, un bureau, une production ou un atelier. Le LOMA, 9 rue René Cassin, 91300 Massy, 06 67 00 39 06.",
+      "nav": "Contact",
+      "partageAlt": "La façade du LOMA à Massy",
+      "accroche": "Venez tourner au LOMA"
+    },
+    "404": {
+      "titre": "Coupez ! Page introuvable : Le LOMA",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Coupez !"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Tiers-lieu audiovisuel · Massy",
+      "titre1": "Le terrain de jeu",
+      "titre2": "audiovisuel",
+      "titre3": "de Massy",
+      "texte": "Trois studios de tournage, un coworking, des bureaux et des ateliers d'éducation à l'image, sous le même toit.",
+      "action": "Demander un devis",
+      "action2": "Voir les studios",
+      "info": "Coworking dès 17 € HT la journée · studios dès 60 € HT l'heure",
+      "alt": "Caméra de plateau dans un studio plongé dans le noir, voyant rouge allumé"
+    },
+    "regie": {
+      "surtitre": "La régie",
+      "titre": "Trois plateaux à l'antenne",
+      "programme": "Programme",
+      "sources": "Sources",
+      "levier": "Levier de la régie",
+      "voir": "Voir la fiche du studio",
+      "pourquoi": "Pour"
+    },
+    "conducteur": {
+      "surtitre": "Au programme",
+      "titre": "Création, production et apprentissage, sous le même toit",
+      "texte": "Le LOMA est un lieu hybride au service des idées, des projets et de celles et ceux qui les font vivre : des pros, des créateurs indépendants et des curieux.",
+      "antenne": "À l'antenne",
+      "voir": "Voir"
+    },
+    "espaces": {
+      "surtitre": "Espaces de travail",
+      "titre": "Un bureau au milieu des plateaux",
+      "texte": "Cuisine, café et thé, Wi-Fi et parking compris. Prix hors taxes.",
+      "coworking": "Coworking",
+      "coworkingDetail": "35 m², réservation obligatoire",
+      "bureaux": "Bureaux",
+      "bureauxDetail": "De 10 à 27 m², pour une équipe ou un projet qui démarre",
+      "bureauxPrix": "dès 300 € HT",
+      "bureauxUnite": "par mois, charges comprises",
+      "salle": "Salle de réunion",
+      "salleDetail": "30 personnes, vidéoprojecteur, écran TV et paperboard",
+      "sallePrix": "220 € HT",
+      "salleUnite": "la demi-journée (4 h)",
+      "duree": "Durée de la location",
+      "voir": "Tous les tarifs"
+    },
+    "productions": {
+      "surtitre": "Productions",
+      "titre": "On tourne aussi pour vous",
+      "texte": "Une idée, un événement, une marque à filmer : l'équipe du LOMA s'occupe du tournage, du montage et de l'habillage.",
+      "action": "Parler de votre film",
+      "piste": "Piste de montage : six formats",
+      "pub": "Publicité"
+    },
+    "education": {
+      "surtitre": "Éducation à l'image",
+      "titre": "Apprendre à lire les images",
+      "texte": "Manipuler une caméra, tester le fond vert, analyser des vidéos, passer de l'autre côté du plateau : des ateliers ludiques pour former des spectateurs critiques, et des créateurs.",
+      "action": "Découvrir les ateliers",
+      "antenne": "On air"
+    },
+    "acces": {
+      "surtitre": "Venir au LOMA",
+      "titre": "9 rue René Cassin, Massy",
+      "l1": "Accès de plain-pied depuis la rue,",
+      "l2": "camion jusqu'à l'intérieur des studios,",
+      "l3": "parking sur place.",
+      "l4": "Appelez quand même avant de passer :",
+      "l5": "on ne sait jamais.",
+      "alt": "La façade du LOMA, enseigne verte au-dessus du rideau métallique",
+      "action": "Écrire au LOMA",
+      "prompteur": "Prompteur"
+    },
+    "fin": {
+      "titre1": "Silence plateau.",
+      "titre2": "Action !",
+      "texte": "Dites-nous ce que vous voulez tourner, louer ou apprendre : on vous répond avec un devis.",
+      "action": "Demander un devis",
+      "clapScene": "Scène",
+      "clapPrise": "Prise",
+      "clapProd": "Votre projet"
+    }
+  },
+  "studios": {
+    "ouverture": {
+      "surtitre": "Studios de tournage · studio photo",
+      "titre": "Trois plateaux, une adresse",
+      "texte": "Deux studios de tournage et un studio photo, insonorisés et climatisés, avec loge, cuisine et un camion qui entre jusqu'à l'intérieur.",
+      "info": "De 60 € HT l'heure à 980 € HT la journée",
+      "action": "Demander un devis",
+      "echelle": "Les trois plans à la même échelle",
+      "echelleNote": "Plans d'après les fiches techniques du LOMA. Le studio photo n'a pas de plan au sol publié."
+    },
+    "fiche": {
+      "mesures": "Mesures",
+      "tarifs": "Tarifs professionnels",
+      "usages": "On y tourne",
+      "plan": "Plan coté"
+    },
+    "tournes": {
+      "titre": "Ce qui s'y tourne",
+      "texte": "Concerts, émissions, interviews, captations : quelques images des plateaux en action."
+    },
+    "kit": {
+      "titre": "Kit d'éclairage",
+      "texte": "À louer en plus du studio, pour une utilisation sur place, à la journée de 10 h.",
+      "prix135": "au LOMA135",
+      "prix58": "au LOMA58 et au studio photo",
+      "liste": "Dans le kit"
+    },
+    "inclus": {
+      "titre": "Inclus dans tous les studios"
+    },
+    "fin": {
+      "titre": "Une date en tête ?",
+      "texte": "Dites-nous le studio, le jour et ce que vous tournez : on vous confirme la disponibilité et le devis.",
+      "action": "Bloquer le plateau"
+    }
+  },
+  "espaces": {
+    "ouverture": {
+      "surtitre": "Espaces de travail",
+      "titre": "Travailler au milieu des plateaux",
+      "texte": "Un coworking, des bureaux et une salle de réunion, à deux pas des studios. Cuisine, café, Wi-Fi et parking compris.",
+      "prix": "17 €",
+      "prixUnite": "HT la journée de coworking",
+      "info": "Coworking dès 17 € HT la journée",
+      "action": "Réserver une journée"
+    },
+    "coworking": {
+      "titre": "Le coworking",
+      "texte": "35 m² de grandes tables et un coin salon, pour poser son ordinateur entre deux tournages. Réservation obligatoire.",
+      "action": "Réserver le coworking"
+    },
+    "bureaux": {
+      "titre": "Les bureaux",
+      "texte": "Des bureaux fermés de 10 à 27 m², pour une équipe ou un projet qui se développe, à côté des studios et de la régie.",
+      "prix": "dès 300 € HT",
+      "unite": "par mois, charges comprises",
+      "action": "Demander un bureau"
+    },
+    "salle": {
+      "titre": "La salle de réunion",
+      "texte": "Jusqu'à 30 personnes, avec vidéoprojecteur, écran TV et paperboard. Climatisée et chauffée.",
+      "places": "30 places",
+      "associations": "Associations : contactez-nous pour vos conditions.",
+      "action": "Réserver la salle"
+    },
+    "services": {
+      "titre": "Compris dans chaque espace"
+    },
+    "fin": {
+      "titre": "Une table, un bureau ou une salle ?",
+      "texte": "Dites-nous pour combien de personnes et à quelles dates.",
+      "action": "Demander un devis"
+    }
+  },
+  "education": {
+    "ouverture": {
+      "surtitre": "Éducation à l'image",
+      "titre": "De l'autre côté de l'écran",
+      "texte": "Les images sont partout : pubs, stories, séries, blockbusters. Nos ateliers apprennent à les comprendre en les fabriquant, caméra en main.",
+      "info": "Ateliers pour enfants et adultes · fond vert et histoire de l'image en 2 h",
+      "action": "Organiser un atelier",
+      "antenne": "On air",
+      "alt": "Des enfants découvrent la régie d'un plateau télé"
+    },
+    "intro": {
+      "titre": "Former des spectateurs critiques, et des créateurs",
+      "texte": "Chaque atelier est ludique et concret : on manipule, on tourne, on regarde ce qu'on a fait et on en parle. Âge, taille du groupe, durée et tarif : on en parle ensemble selon votre groupe."
+    },
+    "fondVert": {
+      "incruster": "Incrustation",
+      "avant": "Fond vert",
+      "apres": "Décor incrusté"
+    },
+    "frise": "Du feu de camp au streaming",
+    "roles": "Tirez votre rôle",
+    "duree": "Durée",
+    "fin": {
+      "titre": "Un groupe, une classe, une équipe ?",
+      "texte": "Dites-nous qui vient et ce qui vous tente : on vous propose l'atelier qui va avec.",
+      "action": "Organiser un atelier"
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "surtitre": "Contact",
+      "titre": "Venez tourner au LOMA",
+      "texte": "9 rue René Cassin, 91300 Massy. Appelez quand même avant de passer : on ne sait jamais.",
+      "info": "Réponse avec un devis",
+      "action": "Remplir la demande",
+      "appeler": "Appeler le LOMA"
+    },
+    "devis": {
+      "titre": "Votre demande de devis",
+      "texte": "Trois étapes, deux minutes. La demande est simulée dans cette maquette.",
+      "etape1": "Votre projet",
+      "etape2": "Quand et combien",
+      "etape3": "Vous",
+      "projet": "Ce que vous voulez réserver ou faire",
+      "date": "Date souhaitée",
+      "duree": "Durée",
+      "dureeChoix": "Une heure ou quelques heures|Une journée|Une semaine|Un mois ou plus",
+      "personnes": "Nombre de personnes",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "telephone": "Téléphone",
+      "email": "E-mail",
+      "societe": "Société ou structure (facultatif)",
+      "message": "Votre message",
+      "messageAide": "Ce que vous tournez, votre événement, votre groupe…",
+      "suivant": "Étape suivante",
+      "precedent": "Étape précédente",
+      "envoyer": "Envoyer la demande",
+      "recap": "Votre demande",
+      "recapVide": "Choisissez un espace ou un service.",
+      "rgpd": "Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "etapeSur": "Étape {n} sur 3",
+      "choisir": "Choisir…",
+      "requis": "Ce champ est à remplir."
+    },
+    "acces": {
+      "titre": "Accès",
+      "adresse": "9 rue René Cassin, 91300 Massy",
+      "plainpied": "Accès de plain-pied depuis la rue, camion jusqu'à l'intérieur des studios.",
+      "parking": "Parking sur place.",
+      "horaires": "Horaires selon les réservations : appelez avant de passer.",
+      "itineraire": "Itinéraire",
+      "email": "E-mail",
+      "badge": "Accès plateau"
+    }
+  },
+  "introuvable": {
+    "titre": "Coupez ! Cette prise n'existe pas.",
+    "texte": "La page demandée a été coupée au montage, ou n'a jamais été tournée.",
+    "retour": "Revenir à l'accueil",
+    "mire": "Mire de barres"
+  }
+}

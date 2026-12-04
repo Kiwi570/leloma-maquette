@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Le LOMA — trois directions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"League Spartan";src:url(fonts/league-spartan-latin-800-normal.woff2) format("woff2");font-weight:800}
+@font-face{font-family:"League Spartan";src:url(fonts/league-spartan-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"Unbounded";src:url(fonts/unbounded-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Permanent Marker";src:url(fonts/permanent-marker-latin-400-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0}
+body{background:#2a2a2a;font-family:system-ui,sans-serif;padding:24px;color:#111}
+h1{color:#fff;font:600 20px system-ui;margin-bottom:6px}
+.sous{color:#bbb;font-size:14px;margin-bottom:18px}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.d{border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tete{padding:28px 26px 22px;min-height:330px;position:relative}
+.etiq{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;opacity:.8;margin-bottom:14px;display:flex;gap:8px;align-items:center}
+.reco{background:#fff;color:#111;padding:4px 7px;border-radius:4px}
+.nuancier{display:flex;height:64px}
+.nuancier div{flex:1;display:flex;align-items:flex-end;padding:6px 8px;font:500 11px "IBM Plex Mono",monospace}
+.corps{padding:20px 26px 26px;font-size:14px;line-height:1.5;flex:1}
+.corps b{display:block;margin-top:12px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.bouton{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;margin-top:18px}
+/* D1 */
+.d1 .tete{background:#16161D;color:#F3F1EC;font-family:"Instrument Sans"}
+.d1 h2{font:800 64px/.9 "League Spartan";text-transform:uppercase;letter-spacing:-.01em}
+.d1 .logo{font:800 28px/1 "League Spartan";letter-spacing:.02em;display:flex;align-items:center;gap:2px;margin-bottom:22px}
+.d1 .logo i{width:.78em;height:.78em;border-radius:50%;background:#E8352B;display:inline-block;margin:0 .04em}
+.d1 .tc{font:500 15px "IBM Plex Mono";color:#F3F1EC;display:flex;align-items:center;gap:8px;margin-top:16px}
+.d1 .tc::before{content:"";width:10px;height:10px;border-radius:50%;background:#E8352B}
+.d1 p{margin-top:14px;font-size:16px;opacity:.85}
+.d1 .bouton{background:#D92D22;color:#fff}
+.d1 .corps{background:#F3F1EC;font-family:"Instrument Sans"}
+/* D2 */
+.d2 .tete{background:#F6F5F1;font-family:"DM Sans"}
+.d2 h2{font:700 46px/1.02 "Unbounded";letter-spacing:-.02em}
+.d2 .vert{background:#19A33E;color:#111;padding:0 .12em;border-radius:.12em}
+.d2 p{margin-top:14px;font-size:16px}
+.d2 .bouton{background:#19A33E;color:#111}
+.d2 .corps{background:#fff;font-family:"DM Sans"}
+/* D3 */
+.d3 .tete{background:#EFEDE6;font-family:"Public Sans"}
+.d3 h2{font-family:"Archivo";font-weight:850;font-stretch:62%;font-size:84px;line-height:.86;text-transform:uppercase}
+.d3 .clap{margin-top:14px;background:#121212;color:#fff;border-radius:6px;padding:10px 14px;font:24px "Permanent Marker";display:flex;justify-content:space-between}
+.d3 .rayures{height:16px;background:repeating-linear-gradient(-45deg,#121212 0 18px,#fff 18px 36px);border-radius:4px 4px 0 0;margin-top:10px}
+.d3 p{margin-top:12px;font-size:16px}
+.d3 .bouton{background:#F2C230;color:#111}
+.d3 .corps{background:#fff;font-family:"Public Sans"}
+</style></head><body>
+<h1>Le LOMA — trois directions (palette, typographies, moment de l'accueil)</h1>
+<div class="sous">Contrastes mesurés : texte des boutons 4,83:1 (D1), 5,71:1 (D2), 11,27:1 (D3).</div>
+<div class="grille">
+
+<section class="d d1">
+ <div class="tete">
+  <div class="etiq"><span class="reco">Recommandé</span> 1 · La régie · contre-pied</div>
+  <div class="logo">LE L<i></i>MA</div>
+  <h2>Moteur.<br>Ça tourne.</h2>
+  <div class="tc">REC 00:00:12:08</div>
+  <p>Trois studios, des bureaux et des ateliers, à Massy.</p>
+  <span class="bouton">Demander un devis</span>
+ </div>
+ <div class="nuancier"><div style="background:#16161D;color:#eee">#16161D</div><div style="background:#22222C;color:#eee">#22222C</div><div style="background:#F3F1EC">#F3F1EC</div><div style="background:#D92D22;color:#fff">#D92D22</div></div>
+ <div class="corps">Plateau dans le noir, écrans de contrôle, le point rouge du logo devient le voyant REC. Capitales serrées League Spartan (la police de vos fiches), texte Instrument Sans, time-codes en IBM Plex Mono.
+ <b>Moment : la régie</b>Le visiteur pousse le levier du mélangeur en défilant : le programme passe d'un studio à l'autre. Il comprend les trois studios (LOMA135 : 110 m² de plateau, 5 m ; LOMA58 : 58 m² ; studio photo) et leurs prix (850 € HT et 425 € HT la journée de 10 h en semaine, 60 € HT l'heure). Il peut ensuite demander un devis pour ce studio.</div>
+</section>
+
+<section class="d d2">
+ <div class="tete">
+  <div class="etiq">2 · Fond vert</div>
+  <h2>Tournez<br>ici. Allez<br><span class="vert">partout.</span></h2>
+  <p>Le terrain de jeu audiovisuel de Massy.</p>
+  <span class="bouton">Demander un devis</span>
+ </div>
+ <div class="nuancier"><div style="background:#F6F5F1">#F6F5F1</div><div style="background:#E9E8E2">#E9E8E2</div><div style="background:#14161A;color:#eee">#14161A</div><div style="background:#19A33E">#19A33E</div></div>
+ <div class="corps">Studio blanc éclairé, ludique et lumineux, le vert d'incrustation comme accent. Unbounded en titres, DM Sans en texte.
+ <b>Moment : l'incrustation</b>Le visiteur fait défiler : derrière l'équipe en tournage (votre photo), le fond vert devient un plateau, la Lune, une jungle. Il comprend ce que fait un fond vert, celui du LOMA135 (4 × 4 × 6 m) et l'atelier de 2 h. Il peut ensuite réserver l'atelier ou le studio.</div>
+</section>
+
+<section class="d d3">
+ <div class="tete">
+  <div class="etiq">3 · Le clap</div>
+  <h2>Quelle<br>scène ?</h2>
+  <div class="rayures"></div>
+  <div class="clap"><span>Podcast</span><span>prise 1</span></div>
+  <p>Dites-nous ce que vous tournez, on a la pièce.</p>
+  <span class="bouton">Trouver mon espace</span>
+ </div>
+ <div class="nuancier"><div style="background:#EFEDE6">#EFEDE6</div><div style="background:#121212;color:#eee">#121212</div><div style="background:#fff">#FFFFFF</div><div style="background:#F2C230">#F2C230</div></div>
+ <div class="corps">Feuille de service et ruban gaffer : direct, drôle, très lisible. Archivo très condensée en titres, Public Sans en texte, écriture au feutre sur le clap.
+ <b>Moment : le clap qui oriente</b>Le visiteur écrit sa scène sur le clap (podcast, concert, portraits, réunion à 30, journée de travail) et le fait claquer : coupez, l'écran passe à l'espace qui convient, taille et prix compris (17 € HT la journée de coworking, 220 € HT la demi-journée de salle…). Il peut ensuite demander son devis, prérempli.</div>
+</section>
+</div>
+</body></html>

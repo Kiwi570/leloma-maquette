@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  20/22
+  fait en 32 s
+… mesures:balayage
+  fait en 12 s
+… films
+  fait en 61 s
+
+Échecs : 0 · À regarder : 10 · Non lancé : 0
+Rapport : /home/claude/leloma-maquette/_audit/rapport/rapport.md (passe 20261204-131239-standard-cible-partiel)

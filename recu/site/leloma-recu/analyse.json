@@ -1,0 +1,5073 @@
+{
+  "dossier": "/Users/paul/Downloads/leloma-recu",
+  "date": "2026-12-04T11:45:23.079Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "studio-photo-leloma.jpg",
+      "ecarter": "loma58-leloma-2.jpg",
+      "type": "quasi-doublon",
+      "distance": 7,
+      "ressemblance": 0.82
+    },
+    {
+      "garder": "studio-photo-leloma-2.jpg",
+      "ecarter": "loma58-leloma.jpg",
+      "type": "quasi-doublon",
+      "distance": 11,
+      "ressemblance": 0.8
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 1678,
+      "hauteur": 613,
+      "ratio": "2.74",
+      "ratio_valeur": 2.737,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 102831,
+      "transparence": true,
+      "sujet": {
+        "x": 10.4,
+        "y": 28,
+        "l": 63.3,
+        "h": 50.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        50
+      ],
+      "cadrage_css": "42% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 33,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Région · ÎledeFrance",
+        "blocs": 2,
+        "surface": 27.2,
+        "details": [
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÎledeFrance",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "44301d4d67131140",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "article.jpg",
+      "nom": "article",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 251911,
+      "transparence": false,
+      "sujet": {
+        "x": 19.6,
+        "y": 25.6,
+        "l": 62.9,
+        "h": 44.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 59.9,
+        "bruit": 1.44,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "245a9d0e0f077003",
+      "drapeaux": [
+        "produit",
+        "calme bas/haut"
+      ]
+    },
+    {
+      "fichier": "article-2.jpg",
+      "nom": "article-2",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 180035,
+      "transparence": false,
+      "sujet": {
+        "x": 26.9,
+        "y": 13.2,
+        "l": 49.3,
+        "h": 73.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        45
+      ],
+      "cadrage_css": "51% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 21.3,
+        "bruit": 0.47,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "60868e0f8eb29228",
+      "drapeaux": [
+        "produit",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "article-3.jpg",
+      "nom": "article-3",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 488830,
+      "transparence": false,
+      "sujet": {
+        "x": 18.7,
+        "y": 13.6,
+        "l": 62.2,
+        "h": 73.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 84.7,
+        "bruit": 3.16,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "70170f0f2b130716",
+      "drapeaux": [
+        "produit",
+        "calme gauche/droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "article-4.jpg",
+      "nom": "article-4",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 257368,
+      "transparence": false,
+      "sujet": {
+        "x": 15.2,
+        "y": 18.8,
+        "l": 67.8,
+        "h": 76.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 20.7,
+        "bruit": 0.7,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c8b69612139b131b",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "article-5.jpg",
+      "nom": "article-5",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 222464,
+      "transparence": false,
+      "sujet": {
+        "x": 19,
+        "y": 11.6,
+        "l": 62.8,
+        "h": 84.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        43
+      ],
+      "cadrage_css": "53% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 20.6,
+        "bruit": 0.58,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0024242424cc8606",
+      "drapeaux": [
+        "produit",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "article-6.jpg",
+      "nom": "article-6",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 47230,
+      "transparence": false,
+      "sujet": {
+        "x": 35,
+        "y": 21.3,
+        "l": 28.1,
+        "h": 59.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 2.4,
+        "bruit": 0.09,
+        "compression": 1.59,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0010144d24074f20",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "compression visible",
+        "calme gauche/haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "article-7.jpg",
+      "nom": "article-7",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 230586,
+      "transparence": false,
+      "sujet": {
+        "x": 14.8,
+        "y": 0.2,
+        "l": 72.8,
+        "h": 99.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        37
+      ],
+      "cadrage_css": "48% 37%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 15.3,
+        "bruit": 0.28,
+        "compression": 1.83,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "98fce8f9b9393b72",
+      "drapeaux": [
+        "produit",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "article-8.jpg",
+      "nom": "article-8",
+      "drapeau": "produit",
+      "largeur": 1999,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 78896,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 37.5,
+        "l": 63.2,
+        "h": 25.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 24.1,
+        "bruit": 0.27,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "12c9922b2bd62900",
+      "drapeaux": [
+        "produit",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "article-9.jpg",
+      "nom": "article-9",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 466595,
+      "transparence": false,
+      "sujet": {
+        "x": 30.1,
+        "y": 8.9,
+        "l": 39,
+        "h": 76.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        36
+      ],
+      "cadrage_css": "50% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 65.6,
+        "bruit": 0.45,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cb8ecdcddbcb9a93",
+      "drapeaux": [
+        "produit",
+        "calme droite/gauche"
+      ]
+    },
+    {
+      "fichier": "article-10.jpg",
+      "nom": "article-10",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 44143,
+      "transparence": false,
+      "sujet": {
+        "x": 26.6,
+        "y": 34.5,
+        "l": 47,
+        "h": 30.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 6.6,
+        "bruit": 0.1,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "002814968a162802",
+      "drapeaux": [
+        "produit",
+        "calme haut/bas/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "article-11.jpg",
+      "nom": "article-11",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 395041,
+      "transparence": false,
+      "sujet": {
+        "x": 19.5,
+        "y": 15.7,
+        "l": 60.1,
+        "h": 70.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        43
+      ],
+      "cadrage_css": "50% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 35.2,
+        "bruit": 1.81,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "700d0f1717170760",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "article-12.jpg",
+      "nom": "article-12",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 415108,
+      "transparence": false,
+      "sujet": {
+        "x": 23.3,
+        "y": 37.5,
+        "l": 53.1,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        49
+      ],
+      "cadrage_css": "49% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 2.1,
+        "bruit": 0.19,
+        "compression": 1.21,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "00224c8696874c22",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "nous-contacter.webp",
+      "nom": "nous-contacter",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 55318,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 17.6,
+        "l": 44.1,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        46
+      ],
+      "cadrage_css": "39% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 66.7,
+        "bruit": 1.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "A126 · (A10) · Palai · Palaiseau · D591 · rmarché · Ir-Yvette · Champlan · VILLEBON 2 · Rue de la Prairie · vette · Groupe Hospita · Nord Essonne - S",
+        "blocs": 13,
+        "surface": 19.5,
+        "details": [
+          {
+            "texte": "A126",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(A10)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Palai",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Palaiseau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D591",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rmarché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ir-Yvette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Champlan",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VILLEBON 2",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de la Prairie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Groupe Hospita",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1626a8395e5ac272",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "nous-contacter-2.webp",
+      "nom": "nous-contacter-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 54544,
+      "transparence": false,
+      "sujet": {
+        "x": 16.7,
+        "y": 36.9,
+        "l": 46.3,
+        "h": 57.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        57
+      ],
+      "cadrage_css": "41% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 71.7,
+        "bruit": 1.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Verrières-le-Buisson · LE PARC DE · VERRIERES · RER · Lycée Parc de Vilgenis · Massy · QUARTIER · VILMORIN · Carre · A126 · Leroy",
+        "blocs": 11,
+        "surface": 12.5,
+        "details": [
+          {
+            "texte": "Verrières-le-Buisson",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE PARC DE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VERRIERES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lycée Parc de Vilgenis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Massy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QUARTIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VILMORIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Carre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A126",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Leroy",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d44233aa3b9d939",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "nous-contacter-3.webp",
+      "nom": "nous-contacter-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 45780,
+      "transparence": false,
+      "sujet": {
+        "x": 15.9,
+        "y": 36,
+        "l": 44.6,
+        "h": 30.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        49
+      ],
+      "cadrage_css": "42% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 52.6,
+        "bruit": 0.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "s de Mazarin · D118 · A126 · N20 · Chilly-Mazarin · E PETIT · LAMPLAN · alier H · McDo",
+        "blocs": 9,
+        "surface": 8.4,
+        "details": [
+          {
+            "texte": "s de Mazarin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D118",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A126",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chilly-Mazarin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E PETIT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LAMPLAN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "alier H",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "McDo",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "75bdafcf8ee4f259",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "nous-contacter-4.webp",
+      "nom": "nous-contacter-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 53888,
+      "transparence": false,
+      "sujet": {
+        "x": 10.7,
+        "y": 38.3,
+        "l": 62,
+        "h": 52.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        53
+      ],
+      "cadrage_css": "42% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 55.5,
+        "bruit": 1.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "arc Heller · RER · RER · Ibis budget · Antony Massy · four Massy · A10 · Merlin Massy · N20 · Plaine de Mo · A10 · Wiss",
+        "blocs": 12,
+        "surface": 12.7,
+        "details": [
+          {
+            "texte": "arc Heller",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "RER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Ibis budget",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Antony Massy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "four Massy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A10",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Merlin Massy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Plaine de Mo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A10",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Wiss",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "54999b525254b4b6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "plateau-tv.jpg",
+      "nom": "plateau-tv",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 346751,
+      "transparence": false,
+      "sujet": {
+        "x": 40.5,
+        "y": 34.2,
+        "l": 49.4,
+        "h": 65.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        54
+      ],
+      "cadrage_css": "60% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 49.5,
+        "bruit": 0.72,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0a3b29178381a4b",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "histoire-image.png",
+      "nom": "histoire-image",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 5845098,
+      "transparence": false,
+      "sujet": {
+        "x": 28.6,
+        "y": 0,
+        "l": 70,
+        "h": 97.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        47
+      ],
+      "cadrage_css": "54% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 63.1,
+        "bruit": 1.63,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "\"Livre\" Jung · POUR LA PREMIÈRE FOIS EN VIDEO. · 24.10.2019 · LES · LOMAINS · LIBRES · RAPIE · LES @ · LOMAINS · BRES",
+        "blocs": 10,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "\"Livre\" Jung",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR LA PREMIÈRE FOIS EN VIDEO.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "24.10.2019",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOMAINS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LIBRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RAPIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES @",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOMAINS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BRES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "171ddd537c3d6faf",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "fond-vert.jpg",
+      "nom": "fond-vert",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 331213,
+      "transparence": false,
+      "sujet": {
+        "x": 0.7,
+        "y": 38.2,
+        "l": 91,
+        "h": 48.3,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        84,
+        49
+      ],
+      "cadrage_css": "84% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 33.2,
+        "bruit": 0.5,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f2d2f03872b179c8",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "ateliers.jpg",
+      "nom": "ateliers",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 410570,
+      "transparence": false,
+      "sujet": {
+        "x": 2,
+        "y": 25.7,
+        "l": 73.7,
+        "h": 74.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        53
+      ],
+      "cadrage_css": "46% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 52.2,
+        "bruit": 1.11,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "395a58496c68797a",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "ateliers-2.jpg",
+      "nom": "ateliers-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 281575,
+      "transparence": false,
+      "sujet": {
+        "x": 10.8,
+        "y": 11.3,
+        "l": 85.1,
+        "h": 88.7,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        53,
+        38
+      ],
+      "cadrage_css": "53% 38%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 35.8,
+        "bruit": 0.7,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f971f0a4c0c1c8a2",
+      "drapeaux": [
+        "lieu",
+        "3 visages"
+      ]
+    },
+    {
+      "fichier": "productions-leloma.png",
+      "nom": "productions-leloma",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 3973840,
+      "transparence": false,
+      "sujet": {
+        "x": 28.7,
+        "y": 50.1,
+        "l": 71,
+        "h": 49.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        64
+      ],
+      "cadrage_css": "49% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 51.6,
+        "bruit": 1.45,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0e1e3e3a36361b8",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "productions-leloma-2.png",
+      "nom": "productions-leloma-2",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 5130920,
+      "transparence": false,
+      "sujet": {
+        "x": 57.9,
+        "y": 31.3,
+        "l": 41.9,
+        "h": 68.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        68,
+        51
+      ],
+      "cadrage_css": "68% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 72.4,
+        "bruit": 1.63,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ÉCONOMIE · le concours · au service de · HAMPIONNAT · de FRANCE · LIES D'ÉNERGIE",
+        "blocs": 6,
+        "surface": 0.5,
+        "details": [
+          {
+            "texte": "ÉCONOMIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "le concours",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "au service de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAMPIONNAT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de FRANCE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LIES D'ÉNERGIE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "ce0433b11114161a",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "productions-leloma-3.jpg",
+      "nom": "productions-leloma-3",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 556111,
+      "transparence": false,
+      "sujet": {
+        "x": 46.8,
+        "y": 39.2,
+        "l": 25.8,
+        "h": 47.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        53
+      ],
+      "cadrage_css": "60% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 81.7,
+        "bruit": 1.4,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "HP BTP",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "HP BTP",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6deb666c16440f85",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "productions-leloma-4.jpg",
+      "nom": "productions-leloma-4",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 417467,
+      "transparence": false,
+      "sujet": {
+        "x": 35.1,
+        "y": 48,
+        "l": 28.1,
+        "h": 23.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        54
+      ],
+      "cadrage_css": "49% 54%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 38.7,
+        "bruit": 0.78,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Institut G9- · @g9plus #g9plus · sitsi",
+        "blocs": 3,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "Institut G9-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "@g9plus #g9plus",
+            "niveau": "marque"
+          },
+          {
+            "texte": "sitsi",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e8f0f14de1a12968",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "productions-leloma-5.jpg",
+      "nom": "productions-leloma-5",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 559560,
+      "transparence": false,
+      "sujet": {
+        "x": 45.7,
+        "y": 48.5,
+        "l": 44.8,
+        "h": 46.4,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        62
+      ],
+      "cadrage_css": "68% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 39,
+        "bruit": 0.92,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LUSC · ONTE",
+        "blocs": 2,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "LUSC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ONTE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8cd86834d1b2d2d2",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "productions-leloma-6.jpg",
+      "nom": "productions-leloma-6",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 190395,
+      "transparence": false,
+      "sujet": {
+        "x": 28,
+        "y": 44.7,
+        "l": 13.5,
+        "h": 55.3,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        61
+      ],
+      "cadrage_css": "35% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 5.4,
+        "bruit": 0.26,
+        "compression": 1.36,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c0c4c2523495cc89",
+      "drapeaux": [
+        "produit",
+        "floue"
+      ]
+    },
+    {
+      "fichier": "studio-photo-leloma.jpg",
+      "nom": "studio-photo-leloma",
+      "drapeau": "lieu",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 208641,
+      "transparence": false,
+      "sujet": {
+        "x": 24.1,
+        "y": 9.1,
+        "l": 62.7,
+        "h": 38,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        26
+      ],
+      "cadrage_css": "57% 26%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 59.3,
+        "bruit": 0.22,
+        "compression": 0.9,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO · PHOTO · STUDIO PHOTO · FICHE TECHNIQUE · • Hauteur sous plafond : · 2,8 m · • Espace insonorisé et · cl",
+        "blocs": 26,
+        "surface": 13.6,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PHOTO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "STUDIO PHOTO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "FICHE TECHNIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Hauteur sous plafond :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2,8 m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Espace insonorisé et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "climatisé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Alimentation électrique:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "25 A sortie prises 16A",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f2ccb735b5b5b5b3",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "studio-photo-leloma-2.jpg",
+      "nom": "studio-photo-leloma-2",
+      "drapeau": "lieu",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 228732,
+      "transparence": false,
+      "sujet": {
+        "x": 38.7,
+        "y": 9.3,
+        "l": 51.9,
+        "h": 56.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        35
+      ],
+      "cadrage_css": "57% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 72.4,
+        "bruit": 0.21,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO · PHOTO · STUDIO PHOTO · TARIFS · Semaine · Week end · Professionnels · 60€ HT nu / heure (min 3h) · 70€ ",
+        "blocs": 30,
+        "surface": 14.7,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PHOTO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "STUDIO PHOTO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TARIFS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Semaine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Week end",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Professionnels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "60€ HT nu / heure (min 3h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "70€ HT nu / heure (min 3h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Associations et particuliers, nous contacter directement",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f2cc860d17e0868a",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "loma58-leloma.jpg",
+      "nom": "loma58-leloma",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 240832,
+      "transparence": false,
+      "sujet": {
+        "x": 35.2,
+        "y": 1.8,
+        "l": 52.4,
+        "h": 39.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        30
+      ],
+      "cadrage_css": "54% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 72,
+        "bruit": 0.2,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO DE · TOURNAGE · LOMA58 · TARIFS · Semaine · Week ends · Professionnels · 425€ HT nu / jour (10h) · 490€ H",
+        "blocs": 30,
+        "surface": 15.2,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO DE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TOURNAGE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOMA58",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TARIFS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Semaine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Week ends",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Professionnels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "425€ HT nu / jour (10h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "490€ HT nu / jour (10h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Associations et particuliers, nous contacter directement",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "705c4ccd16e0868a",
+      "doublon_de": {
+        "fichier": "studio-photo-leloma-2.jpg",
+        "type": "quasi-doublon",
+        "distance": 11,
+        "ressemblance": 0.8
+      },
+      "drapeaux": [
+        "autre",
+        "document lisible",
+        "quasi-doublon de studio-photo-leloma-2.jpg"
+      ]
+    },
+    {
+      "fichier": "loma58-leloma-2.jpg",
+      "nom": "loma58-leloma-2",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 214033,
+      "transparence": false,
+      "sujet": {
+        "x": 26.6,
+        "y": 1.8,
+        "l": 63.5,
+        "h": 84.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        37
+      ],
+      "cadrage_css": "52% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 59.6,
+        "bruit": 0.2,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO DE · TOURNAGE · LOMA58 · FICHE TECHNIQUE · • Surface totale: 58 m? · • Hauteur sous plafond : · 2,8 m · •",
+        "blocs": 24,
+        "surface": 13.7,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO DE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TOURNAGE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOMA58",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FICHE TECHNIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Surface totale: 58 m?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Hauteur sous plafond :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2,8 m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Plateau insonorisé et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "climatisé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Alimentation électrique:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "705cb3b5b5b5b5b2",
+      "doublon_de": {
+        "fichier": "studio-photo-leloma.jpg",
+        "type": "quasi-doublon",
+        "distance": 7,
+        "ressemblance": 0.82
+      },
+      "drapeaux": [
+        "autre",
+        "document lisible",
+        "quasi-doublon de studio-photo-leloma.jpg"
+      ]
+    },
+    {
+      "fichier": "loma135-leloma.jpg",
+      "nom": "loma135-leloma",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 236349,
+      "transparence": false,
+      "sujet": {
+        "x": 4,
+        "y": 10.5,
+        "l": 45.1,
+        "h": 70.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        39
+      ],
+      "cadrage_css": "37% 39%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 63.8,
+        "bruit": 0.25,
+        "compression": 0.76,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO DE · TOURNAGE · • Surface totale: 135 m? · • Grid de 9mx6mx4,7m · comportant une croix · centrale · • Fon",
+        "blocs": 37,
+        "surface": 16.7,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO DE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TOURNAGE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Surface totale: 135 m?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Grid de 9mx6mx4,7m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "comportant une croix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "centrale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Fond vert cyclo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "4mx4mx6m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Plateau insonorisé et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "climatisé",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e0ec33b3b8bcb0b3",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "loma135-leloma-2.jpg",
+      "nom": "loma135-leloma-2",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 226059,
+      "transparence": false,
+      "sujet": {
+        "x": 2.5,
+        "y": 7.8,
+        "l": 65.5,
+        "h": 60.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        35
+      ],
+      "cadrage_css": "42% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 69.9,
+        "bruit": 0.18,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LE LOMA · AUDIOVISUEL, ARTISTIQUE ET CULTUREL · STUDIO DE · TOURNAGE · LOMA135 · TARIFS · Semaine · Week end · Professionnels · 850€ HT nu / jour (10h) · 980€ H",
+        "blocs": 30,
+        "surface": 15.8,
+        "details": [
+          {
+            "texte": "LE LOMA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AUDIOVISUEL, ARTISTIQUE ET CULTUREL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STUDIO DE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TOURNAGE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOMA135",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TARIFS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Semaine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Week end",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Professionnels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "850€ HT nu / jour (10h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "980€ HT nu / jour (10h)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Associations et particuliers, nous contacter directement",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e0ec4ccc17a2868a",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "loma58.jpg",
+      "nom": "loma58",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 377663,
+      "transparence": false,
+      "sujet": {
+        "x": 44.1,
+        "y": 23.5,
+        "l": 25,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        37
+      ],
+      "cadrage_css": "57% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 33.9,
+        "bruit": 0.75,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f878f8f869612613",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "loma58-2.jpg",
+      "nom": "loma58-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 322858,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 14.7,
+        "l": 75,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        40
+      ],
+      "cadrage_css": "49% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 26.1,
+        "bruit": 0.58,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f838e0e049597cf9",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "studios-leloma.jpg",
+      "nom": "studios-leloma",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 271953,
+      "transparence": false,
+      "sujet": {
+        "x": 25.4,
+        "y": 28.8,
+        "l": 55.4,
+        "h": 66.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        56
+      ],
+      "cadrage_css": "53% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 11.9,
+        "bruit": 0.38,
+        "compression": 1.88,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "74e81e30b83871c0",
+      "drapeaux": [
+        "lieu",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "loma58-3.jpg",
+      "nom": "loma58-3",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 167118,
+      "transparence": false,
+      "sujet": {
+        "x": 34.3,
+        "y": 34.2,
+        "l": 30.2,
+        "h": 65.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        64
+      ],
+      "cadrage_css": "51% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 9.5,
+        "bruit": 0.3,
+        "compression": 1.56,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "WIP · WIP",
+        "blocs": 2,
+        "surface": 0.6,
+        "details": [
+          {
+            "texte": "WIP",
+            "niveau": "marque"
+          },
+          {
+            "texte": "WIP",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "139333f0f0cceccc",
+      "drapeaux": [
+        "lieu",
+        "compression visible",
+        "filigrane ou marque",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "loma58-4.jpg",
+      "nom": "loma58-4",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 236642,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 30.9,
+        "l": 25,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 24.1,
+        "bruit": 0.3,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "FAIRES · FRES · bone · SV7: · FAIRES · one · AFFAIRES",
+        "blocs": 7,
+        "surface": 0.3,
+        "details": [
+          {
+            "texte": "FAIRES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "FRES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bone",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SV7:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FAIRES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "one",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AFFAIRES",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "2f1d594d71717116",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "studios-leloma-2.jpg",
+      "nom": "studios-leloma-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1129,
+      "ratio": "16:9",
+      "ratio_valeur": 1.771,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 279760,
+      "transparence": false,
+      "sujet": {
+        "x": 88.2,
+        "y": 12.6,
+        "l": 11.8,
+        "h": 31.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        95,
+        26
+      ],
+      "cadrage_css": "95% 26%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 35.2,
+        "bruit": 0.6,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c2c28280e28a9030",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "studios-leloma-3.jpg",
+      "nom": "studios-leloma-3",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1129,
+      "ratio": "16:9",
+      "ratio_valeur": 1.771,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 217879,
+      "transparence": false,
+      "sujet": {
+        "x": 28.7,
+        "y": 4.6,
+        "l": 26.3,
+        "h": 64.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        40
+      ],
+      "cadrage_css": "45% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 29.4,
+        "bruit": 0.47,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Harold",
+        "blocs": 1,
+        "surface": 0.6,
+        "details": [
+          {
+            "texte": "Harold",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e3f0f2f2e2f092b3",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "loma58-5.jpg",
+      "nom": "loma58-5",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1127,
+      "ratio": "16:9",
+      "ratio_valeur": 1.775,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 230649,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 27.9,
+        "l": 16.2,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        38
+      ],
+      "cadrage_css": "49% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 26.7,
+        "bruit": 0.38,
+        "compression": 1.32,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f2f61636765ad82e",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "studios-leloma-4.jpg",
+      "nom": "studios-leloma-4",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 273282,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 45.6,
+        "l": 33.8,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        56
+      ],
+      "cadrage_css": "58% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 38,
+        "bruit": 0.57,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fddcf6f4f4c59cd4",
+      "drapeaux": [
+        "lieu",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "studios-leloma-5.jpg",
+      "nom": "studios-leloma-5",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 299182,
+      "transparence": false,
+      "sujet": {
+        "x": 15.2,
+        "y": 11.2,
+        "l": 34.2,
+        "h": 40.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        41
+      ],
+      "cadrage_css": "41% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 33.9,
+        "bruit": 0.61,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c89a368a2c3b3bb8",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "studios-leloma-6.jpg",
+      "nom": "studios-leloma-6",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 224366,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 22.1,
+        "l": 44.1,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        33
+      ],
+      "cadrage_css": "45% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 24.8,
+        "bruit": 0.44,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b4b49220a2c1e0e4",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "loma58-6.jpg",
+      "nom": "loma58-6",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 284252,
+      "transparence": false,
+      "sujet": {
+        "x": 23.4,
+        "y": 21.2,
+        "l": 42.7,
+        "h": 29.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        40
+      ],
+      "cadrage_css": "52% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 23.8,
+        "bruit": 0.4,
+        "compression": 1.55,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b0f070746060f0a0",
+      "drapeaux": [
+        "lieu",
+        "compression visible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "salle-reunion.jpg",
+      "nom": "salle-reunion",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1496,
+      "ratio": "4:3",
+      "ratio_valeur": 1.337,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 364858,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 23.5,
+        "l": 48.5,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        34
+      ],
+      "cadrage_css": "59% 34%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 39.8,
+        "bruit": 0.56,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "31b13178cc363333",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "bureaux.jpg",
+      "nom": "bureaux",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 439966,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 36.8,
+        "l": 44.1,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 33.1,
+        "bruit": 0.69,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f95fc7675b70f0f4",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "coworking-reservation-obligatoire-merci.jpg",
+      "nom": "coworking-reservation-obligatoire-merci",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 961,
+      "ratio": "2.08",
+      "ratio_valeur": 2.081,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 504108,
+      "transparence": false,
+      "sujet": {
+        "x": 16.2,
+        "y": 23.5,
+        "l": 57.4,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 54.8,
+        "bruit": 1.07,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "AX III",
+        "blocs": 1,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "AX III",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d4f0be41f9cbc7cd",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "espaces-travail-leloma.jpg",
+      "nom": "espaces-travail-leloma",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 276116,
+      "transparence": false,
+      "sujet": {
+        "x": 59.2,
+        "y": 51.7,
+        "l": 37.6,
+        "h": 31.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        60
+      ],
+      "cadrage_css": "69% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 23.1,
+        "bruit": 0.39,
+        "compression": 1.66,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "3ef7e7ef4f63797f",
+      "drapeaux": [
+        "lieu",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "espaces-travail-leloma-2.jpg",
+      "nom": "espaces-travail-leloma-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 461208,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 26.5,
+        "l": 39.7,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        42
+      ],
+      "cadrage_css": "59% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 43.9,
+        "bruit": 0.96,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bfb66395ccd87143",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "propos-leloma.jpg",
+      "nom": "propos-leloma",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 511707,
+      "transparence": false,
+      "sujet": {
+        "x": 16.2,
+        "y": 34.1,
+        "l": 83.8,
+        "h": 57.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        61
+      ],
+      "cadrage_css": "57% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 71.6,
+        "bruit": 1.27,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8c1fcf9c9dcdcac",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "article-13.jpg",
+      "nom": "article-13",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 54879,
+      "transparence": false,
+      "sujet": {
+        "x": 31.6,
+        "y": 20.6,
+        "l": 35.9,
+        "h": 58.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 2.5,
+        "bruit": 0.15,
+        "compression": 2.13,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "304c4d0d8e0c0c60",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "compression visible",
+        "calme droite/gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "article-14.jpg",
+      "nom": "article-14",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 180187,
+      "transparence": false,
+      "sujet": {
+        "x": 24.5,
+        "y": 0,
+        "l": 58,
+        "h": 100,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        39
+      ],
+      "cadrage_css": "48% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 10.3,
+        "bruit": 0.42,
+        "compression": 1.63,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4e8e8c6cb0b4b49c",
+      "drapeaux": [
+        "produit",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "article-15.jpg",
+      "nom": "article-15",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 730875,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        77,
+        45
+      ],
+      "cadrage_css": "77% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 36.6,
+        "bruit": 1.66,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3e2326797979785c",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "article-16.jpg",
+      "nom": "article-16",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 420135,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 1.5,
+        "l": 32.4,
+        "h": 60.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        37
+      ],
+      "cadrage_css": "53% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 24.7,
+        "bruit": 0.63,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0c273f0938310d33",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "article-17.jpg",
+      "nom": "article-17",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 515314,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        50
+      ],
+      "cadrage_css": "42% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 53.3,
+        "bruit": 1.43,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "97b1392ab2b69992",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "article-18.jpg",
+      "nom": "article-18",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 2356833,
+      "transparence": false,
+      "sujet": {
+        "x": 26.8,
+        "y": 6.1,
+        "l": 69.6,
+        "h": 57.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        40
+      ],
+      "cadrage_css": "57% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 23.3,
+        "bruit": 0.65,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "68a4a0081871b123",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "article-19.jpg",
+      "nom": "article-19",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1999,
+      "ratio": "1:1",
+      "ratio_valeur": 1.001,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 52915,
+      "transparence": false,
+      "sujet": {
+        "x": 36.6,
+        "y": 19.8,
+        "l": 27,
+        "h": 62.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        41
+      ],
+      "cadrage_css": "48% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 16.8,
+        "bruit": 0.07,
+        "compression": 0.8,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "304c4d4d4d4d4d14",
+      "drapeaux": [
+        "produit",
+        "calme droite/gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "article-20.jpg",
+      "nom": "article-20",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 363922,
+      "transparence": false,
+      "sujet": {
+        "x": 44.1,
+        "y": 23.5,
+        "l": 25,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        35
+      ],
+      "cadrage_css": "57% 35%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 32.8,
+        "bruit": 1.24,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4e4e464e14c7c3b0",
+      "drapeaux": [
+        "produit",
+        "calme haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "article-21.jpg",
+      "nom": "article-21",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 45410,
+      "transparence": false,
+      "sujet": {
+        "x": 38.1,
+        "y": 16.6,
+        "l": 24.5,
+        "h": 66.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        37
+      ],
+      "cadrage_css": "51% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 1.3,
+        "bruit": 0.04,
+        "compression": 1.73,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "100c4d4d4d4d4d32",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "compression visible",
+        "calme gauche/droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "article-22.jpg",
+      "nom": "article-22",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 387499,
+      "transparence": false,
+      "sujet": {
+        "x": 29.3,
+        "y": 46.2,
+        "l": 69.8,
+        "h": 44,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        59
+      ],
+      "cadrage_css": "63% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.93,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 44.5,
+        "bruit": 0.29,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "08180806b1b1cde1",
+      "drapeaux": [
+        "produit",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "article-23.jpg",
+      "nom": "article-23",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 3011987,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 25,
+        "l": 16.2,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        43
+      ],
+      "cadrage_css": "36% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 38.8,
+        "bruit": 1.71,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "030525450367660e",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "article-24.jpg",
+      "nom": "article-24",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 182162,
+      "transparence": false,
+      "sujet": {
+        "x": 21.3,
+        "y": 14.5,
+        "l": 57.4,
+        "h": 71.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        38
+      ],
+      "cadrage_css": "50% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 10.4,
+        "bruit": 0.74,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1245496961410b00",
+      "drapeaux": [
+        "produit",
+        "calme gauche/haut/bas/droite"
+      ]
+    }
+  ]
+}

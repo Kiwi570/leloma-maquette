@@ -1,0 +1,80 @@
+{
+  "liste": [
+    {
+      "id": "loma135",
+      "cam": "CAM 1",
+      "nom": "LOMA135",
+      "image": "studio-135",
+      "cadrage": "58% 55%",
+      "accroche": "Le grand plateau",
+      "resume": "135 m², 5 m sous plafond, un grid de 9 × 6 m et un fond vert en cyclo.",
+      "mesures": [
+        ["Surface", "135 m², dont 110 m² de plateau"],
+        ["Hauteur", "5 m, 4,7 m sous le grid"],
+        ["Grid", "9 × 6 m, avec croix centrale"],
+        ["Fond vert", "cyclo de 4 × 4 × 6 m"],
+        ["Électricité", "32 A, prises P17 et 16 A"]
+      ],
+      "chyron": ["110 m² de plateau", "5 m sous plafond", "850 € HT la journée"],
+      "semaine": "850 € HT",
+      "weekend": "980 € HT",
+      "unite": "la journée de 10 h, studio nu",
+      "kit": "290 € HT",
+      "usages": ["Concerts et spectacles filmés en direct", "Tournages de films", "Émissions TV ou web sur plateau", "Défilés et présentations de produits", "Sport et fitness filmés en direct", "Événements pros ou festifs", "Vidéos institutionnelles"],
+      "usagesCourts": "Concerts, films, émissions, défilés"
+    },
+    {
+      "id": "loma58",
+      "cam": "CAM 2",
+      "nom": "LOMA58",
+      "image": "studio-58",
+      "cadrage": "50% 50%",
+      "accroche": "Le plateau d'émission",
+      "resume": "58 m², 6 × 9,7 m, 2,8 m sous plafond, insonorisé et climatisé.",
+      "mesures": [
+        ["Surface", "58 m², 6 × 9,7 m"],
+        ["Hauteur", "2,8 m sous plafond"],
+        ["Plateau", "insonorisé et climatisé"],
+        ["Électricité", "25 A, prises 16 A"]
+      ],
+      "chyron": ["58 m²", "2,8 m sous plafond", "425 € HT la journée"],
+      "semaine": "425 € HT",
+      "weekend": "490 € HT",
+      "unite": "la journée de 10 h, studio nu",
+      "kit": "150 € HT",
+      "usages": ["Podcasts filmés", "Débats et tables rondes", "Interviews et témoignages vidéo", "Émissions", "Réunions filmées", "Formations vidéo et tutoriels"],
+      "usagesCourts": "Podcasts, débats, interviews, tutos"
+    },
+    {
+      "id": "studio-photo",
+      "cam": "CAM 3",
+      "nom": "Studio photo",
+      "image": "studio-photo",
+      "cadrage": "40% 45%",
+      "accroche": "Le studio photo",
+      "resume": "Un fond blanc en cyclo, des fonds de couleur sur demande, 2,8 m sous plafond.",
+      "mesures": [
+        ["Hauteur", "2,8 m sous plafond"],
+        ["Fonds", "cyclo blanc, fonds de couleur sur demande"],
+        ["Espace", "insonorisé et climatisé"],
+        ["Électricité", "25 A, prises 16 A"]
+      ],
+      "chyron": ["Cyclo blanc", "2,8 m sous plafond", "60 € HT l'heure"],
+      "semaine": "60 € HT",
+      "weekend": "70 € HT",
+      "unite": "l'heure, 3 h minimum, studio nu",
+      "kit": "150 € HT",
+      "usages": ["Portraits", "Shootings produits", "Contenus pour les réseaux sociaux", "Books photo", "Créations photographiques"],
+      "usagesCourts": "Portraits, produits, réseaux, books"
+    }
+  ],
+  "kit": ["Console Smartfade ETC 2496, 2 scènes à 24 circuits", "4 fresnels Filmgear Studio 1 kW", "6 Source Four Jr Zoom 575 W", "6 fresnels Junior tungstène Filmgear 300 W", "4 Arri ST2/3 max 3 kW", "3 boules chinoises 2 kW", "3 mandarines 800 W", "13 barres LED au sol full color Ayrton Arcaline 3G", "4 Silent Par 5 × 10 W", "3 Motion Beam Bar", "1 strob KUB 260 RGY", "5 barres Eurolite LED PMB8 RGB 30 W"],
+  "inclus": ["Plateaux insonorisés et climatisés", "Loge", "Cuisine équipée", "Sanitaires", "Accès de plain-pied depuis la rue", "Camion jusqu'à l'intérieur"],
+  "tournes": [
+    { "image": "concert-scene", "legende": "Concert filmé, lumière rouge et barres LED au sol" },
+    { "image": "studio-135-plateau", "legende": "Tournage d'une émission sur le grand plateau blanc" },
+    { "image": "concert-contrebasse", "legende": "Concert intimiste filmé devant public" },
+    { "image": "studio-58-salon", "legende": "Décor salon monté pour une interview" },
+    { "image": "regie-concert", "legende": "La régie d'une captation en direct" }
+  ]
+}

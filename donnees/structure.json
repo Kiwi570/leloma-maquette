@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Le LOMA",
+  "url": "https://leloma-maquette.vercel.app/",
+  "telephone": "+33667003906",
+  "email": "bonjour@leloma.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "9 rue René Cassin",
+    "postalCode": "91300",
+    "addressLocality": "Massy",
+    "addressCountry": "FR"
+  },
+  "sameAs": ["https://www.instagram.com/le_loma/", "https://www.facebook.com/leloma91", "https://www.linkedin.com/company/le-loma/"],
+  "description": "Tiers-lieu audiovisuel à Massy : studios de tournage, studio photo, coworking, bureaux, salle de réunion, productions vidéo et ateliers d'éducation à l'image."
+}

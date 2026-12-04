@@ -1,0 +1,204 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/ouverture-camera-1280.webp",
+      "poids": 63639,
+      "sujet": {
+        "x": 757,
+        "y": 86,
+        "l": 414,
+        "h": 430
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "facade-1280.webp",
+      "poids": 78750,
+      "sujet": {
+        "x": 697,
+        "y": 166,
+        "l": 503,
+        "h": 457
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 89,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "education-a-l-image",
+      "langue": "fr",
+      "fichier": "assets/partage/education-a-l-image-fr.jpg",
+      "gabarit": "droite",
+      "image": "ateliers-regie-1280.webp",
+      "poids": 84106,
+      "sujet": {
+        "x": 600,
+        "y": 162,
+        "l": 600,
+        "h": 468
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "espaces-de-travail",
+      "langue": "fr",
+      "fichier": "assets/partage/espaces-de-travail-fr.jpg",
+      "gabarit": "droite",
+      "image": "coworking-salon-1168.webp",
+      "poids": 74419,
+      "sujet": {
+        "x": 699,
+        "y": 198,
+        "l": 400,
+        "h": 234
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "studios",
+      "langue": "fr",
+      "fichier": "assets/partage/studios-fr.jpg",
+      "gabarit": "droite",
+      "image": "studio-135-1600.webp",
+      "poids": 62389,
+      "sujet": {
+        "x": 713,
+        "y": 244,
+        "l": 379,
+        "h": 165
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

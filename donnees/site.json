@@ -1,0 +1,15 @@
+{
+  "nom": "Le LOMA",
+  "adresse": "https://leloma-maquette.vercel.app",
+  "siteActuel": "www.leloma.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "studios", "espaces-de-travail", "education-a-l-image", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "devis" },
+  "couleurs": { "fond": "#16161D", "texte": "#F3F1EC", "voile": "#16161D", "theme": "#16161D", "ouverture": "#16161D", "menu": "#16161D" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 67 00 39 06", "telephoneLien": "+33667003906", "email": "bonjour@leloma.fr", "adresse": "9 rue René Cassin, 91300 Massy" },
+  "polices": ["/assets/fonts/league-spartan-latin-800-normal.woff2"],
+  "imagePartage": "grok/ouverture-camera-1280.webp",
+  "curseur": false
+}
